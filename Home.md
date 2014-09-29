@@ -1,6 +1,6 @@
 # What is OpenCATS?
-
-[right|180px|OpenCATS][] is a free [Applicant Tracking System][] (ATS).\
+![opencats logo](https://raw.githubusercontent.com/opencats/opencats.github.io/master/logos/opencats-logo.png)
+OpenCATS is a free [Applicant Tracking System][] (ATS).\
  ..designed for Recruiters by the recruiting community who need to
 manage the recruitment process from job posting, candidate application,
 through to candidate selection and submission.
