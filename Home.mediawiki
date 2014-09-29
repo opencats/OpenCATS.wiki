@@ -1,6 +1,6 @@
 __NOTOC__== What is OpenCATS? ==
 
-[[image:workflow.png|right|180px|]]OpenCATS is a free [http://en.wikipedia.org/wiki/Applicant_tracking_system Applicant Tracking System] (ATS).<br />
+[[File:https://github.com/opencats/opencats.github.io/blob/master/logos/opencats-logo.png|180px]]OpenCATS is a free [http://en.wikipedia.org/wiki/Applicant_tracking_system Applicant Tracking System] (ATS).<br />
 
 ..designed for Recruiters by the recruiting community who need to manage the recruitment process from job posting, candidate application, through to candidate selection and submission.
 
