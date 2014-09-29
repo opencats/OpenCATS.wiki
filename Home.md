@@ -1,9 +1,4 @@
-
-Try pandoc!
-from
-to  
-
-\_\_NOTOC\_\_== What is OpenCATS? ==
+# What is OpenCATS?
 
 [right|180px|OpenCATS][] is a free [Applicant Tracking System][] (ATS).\
  ..designed for Recruiters by the recruiting community who need to
