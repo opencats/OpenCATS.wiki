@@ -12,7 +12,7 @@ manage your recruiting workflow.\
 ===<span style="color:#000080"> Thinking Free ATS? Think OpenCATS!
 </span>=== [left|180px|][] Visit the [Demo Site][]
 
-**Missing a feature you need? [Pledge your support for it][]**
+**Missing a feature you need? [Pledge your support for it][https://www.bountysource.com/trackers/4944516-opencats]**
 
 \
 \
