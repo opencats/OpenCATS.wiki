@@ -1,9 +1,6 @@
 ---
-# OpenCATS-Free Applicant Tracking System
-
----
-
-__NOTOC__== What is OpenCATS? ==
+# OpenCATS Applicant Tracking System
+## What is OpenCATS?
 
 [right|180px|OpenCATS](/image:workflow.png "wikilink") is a free [Applicant Tracking System](http://en.wikipedia.org/wiki/Applicant_tracking_system) (ATS).
  ..designed for Recruiters by the recruiting community who need to manage the recruitment process from job posting, candidate application, through to candidate selection and submission.
