@@ -7,7 +7,7 @@ OpenCATS is a free [Applicant Tracking System](http://en.wikipedia.org/wiki/Appl
 This free and open application will install on Linux or Windows to manage your recruiting workflow.
 
 ### FAQ
-
+test link [link text goes here](http://github.com/opencats/opencats)
 -   CATS / OpenCATS /OSATS - [what's it all about](/what's_it_all_about "wikilink")?
 -   The [FAQ](/FAQ "wikilink") answers some of the more common questions around OpenCATS.
 -   The [License FAQ](/License_FAQ "wikilink") answers some of the more common questions around Opensource OpenCATS Licensing.
