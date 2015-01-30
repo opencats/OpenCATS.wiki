@@ -2,13 +2,9 @@
 # OpenCATS Applicant Tracking System
 ## What is OpenCATS?
 
-[right|180px|OpenCATS](/image:workflow.png "wikilink") is a free [Applicant Tracking System](http://en.wikipedia.org/wiki/Applicant_tracking_system) (ATS).
+OpenCATS is a free [Applicant Tracking System](http://en.wikipedia.org/wiki/Applicant_tracking_system) (ATS).
  ..designed for Recruiters by the recruiting community who need to manage the recruitment process from job posting, candidate application, through to candidate selection and submission.
-
 This free and open application will install on Linux or Windows to manage your recruiting workflow.
-===<span style="color:#000080"> Thinking Free ATS? Think OpenCATS! </span>=== [left|180px|](/image:improve_sales.jpg "wikilink") Visit the [Demo Site](/Demo_Site "wikilink")
-
-**Missing a feature you need? [Pledge your support for it](https://fundry.com/project/195-opencats)**
 
 ### FAQ
 
