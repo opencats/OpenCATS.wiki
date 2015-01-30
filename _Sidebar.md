@@ -4,4 +4,4 @@ OpenCATS logo here
 
 [[Demo|http://www.opencats.org/test/cats/]]
 
-[[Example frontpage |http://www.opencats.org/test/cats/careers/index.php?m=careers&p=showAll]]
+[[Example Careers portal |http://www.opencats.org/test/cats/careers/index.php?m=careers&p=showAll]]
