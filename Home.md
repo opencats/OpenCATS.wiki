@@ -1,6 +1,6 @@
 ---
-title: OpenCATS-Free Applicant Tracking System
-permalink: /OpenCATS-Free_Applicant_Tracking_System/
+# OpenCATS-Free Applicant Tracking System
+
 ---
 
 __NOTOC__== What is OpenCATS? ==
