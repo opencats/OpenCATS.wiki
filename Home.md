@@ -1,5 +1,5 @@
 ---
-# OpenCATS Applicant Tracking System
+#  Candidate Applicant Tracking System - OpenCATS
 ## What is OpenCATS?
 
 OpenCATS is a free [Applicant Tracking System](http://en.wikipedia.org/wiki/Applicant_tracking_system) (ATS).
@@ -7,7 +7,6 @@ OpenCATS is a free [Applicant Tracking System](http://en.wikipedia.org/wiki/Appl
 This free and open application will install on Linux or Windows to manage your recruiting workflow.
 
 ### FAQ
-test link [link text goes here](http://github.com/opencats/opencats)
 -   CATS / OpenCATS /OSATS - [what's it all about](/what's_it_all_about "wikilink")?
 -   The [FAQ](/FAQ "wikilink") answers some of the more common questions around OpenCATS.
 -   The [License FAQ](/License_FAQ "wikilink") answers some of the more common questions around Opensource OpenCATS Licensing.
@@ -19,33 +18,17 @@ test link [link text goes here](http://github.com/opencats/opencats)
 -   [Development Guidelines](/Dev-Guide "wikilink") link to topics for developers, access to the SVN repository and the development wiki
 -   [Problem Diagnosis](/Diagnostics "wikilink") notes contain recommended configuration and processes for investigating suspected product problems.
 -   [Bundled Scripts](/Scripts "wikilink") describe the scripts provided in the base CATS package
--   Bug tracking[1](http://www.opencats.org/bugtrack/) services are available
+-   Bug tracking - report your bugs and feature requests through GitHub
 
 ### Download Software
 
-[right|180px|](/image:open-source.jpg "wikilink")
 
 -   The [opencats downloads](/opencats_downloads "wikilink") page has links to all relevant files available today.
--   The [current release](http://www.opencats.org/downloads/opencats-0.9.1a.tar.gz) takes minutes to install.
--   [Subversion access](/Subversion_access "wikilink") is available
+-   The [current developement release](https://github.com/opencats/OpenCATS/archive/master.zip) takes minutes to install.
 
 ### Developer projects
 
 -   [LDAP Authentication module](/LDAP_Authentication_module "wikilink")
--   [Joomla module](/Joomla_module "wikilink")
 -   [Multi-lingual version](/Multi-lingual_version "wikilink")
 -   [Projects/Blue Sky ideas!](/Projects/Blue_Sky_ideas! "wikilink") **(under construction)**
 -   [direct upload from Cats to jobsites](/automatic_uploads "wikilink")
--   [OSATS](/OSATS "wikilink") is the svn code in development
--   [development mailing list](/devmailinglist "wikilink")
--   [suggestions](https://fundry.com/project/195-opencats)
-
-[[/image:opencats-start_here.jpg|"link=downloads"|center|250px|
-
-<div align="center">
-Get started with your FREE ATS today
-
-</div>
-]]
-
-<center>
