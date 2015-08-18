@@ -1,0 +1,1 @@
+[[User support for OpenCATS|forums.opencats.org]]and [[Developer discussion group|https://groups.google.com/forum/#!topic/opencats-dev/]]
