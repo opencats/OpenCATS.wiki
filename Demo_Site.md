@@ -1,7 +1,4 @@
----
-title: Demo Site
-permalink: /Demo_Site/
----
+### Demo Site
 
 An [OpenCATS](demo.opencats.org) test site is available.
 

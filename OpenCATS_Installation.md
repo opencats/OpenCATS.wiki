@@ -1,9 +1,4 @@
----
-title: OpenCATS Installation
-permalink: /OpenCATS_Installation/
----
-
-**Installation Instructions**
+###Installation Instructions
 
 OpenCATS Installation Procedure Last Revised: --[CATSAdmin](/User:CATSAdmin "wikilink") 09:27, 6 May 2009 (UTC)
 

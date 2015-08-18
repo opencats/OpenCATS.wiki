@@ -1,9 +1,7 @@
----
-title: How to script database backups
-permalink: /How_to_script_database_backups/
----
+###How to script database backups
 
-Backup all databases nightly w/ mysqldump
+
+####Backup all databases nightly w/ mysqldump
 -----------------------------------------
 
 (from linux.org) So, I want to take a shell script and be able to put it on any machine - and have it backup the databases on that machine using mysqldump.. and put them each separately into a backup directory.. here's what I came up with.

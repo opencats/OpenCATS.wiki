@@ -1,10 +1,3 @@
----
-title: Workflow
-permalink: /Workflow/
----
-
--taken from mabdalla's post 03/02/2008;
-
 ### Workflow
 
 After a lot of consideration, i have decided to share with you some of our practices that might be helpful and shed some light on how recruiters operate. Please feel free to comment on this post, as any addition will help enrich our common understanding of the recruitment life cycle.

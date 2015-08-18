@@ -1,30 +1,21 @@
----
-title: Install On Microsoft Windows 
-permalink: /Install_On_Microsoft_Windows/
----
-
-**CATS Installation Procedure**
-
-* * * * *
-
-OpenCATS Installation Procedure for Windows 
+### OpenCATS Installation Procedure for Windows 
 
 1.  New Installation (Windows) '''Prerequisites:
-    1.  XAMPP [ <http://www.apachefriends.org/en/xampp-windows.html>]
-    2.  OpenCats Resume Indexing Tools [ <http://www.opencats.org/downloads/setupResumeIndexingTools.exe>]
+    1.  [[XAMPP|http://www.apachefriends.org/en/xampp-windows.html]]
+    2.  [[OpenCats Resume Indexing Tools|http://www.opencats.org/downloads/setupResumeIndexingTools.exe]]
         1.  The Indexing tools contains these
-            1.  Antiword [1](http://www.winfield.demon.nl/#Windows)
-            2.  PdfToText [](http://www.foolabs.com/xpdf/download.html)
-            3.  html2text [ <http://www.mbayer.de/html2text/> ]
-            4.  UnRTF [ <http://www.gnu.org/software/unrtf/unrtf.html> ]
+            1.  [[Antiword|http://www.winfield.demon.nl/#Windows]]
+            2.  [[PdfToText|http://www.foolabs.com/xpdf/download.html]]
+            3.  [[html2text|http://www.mbayer.de/html2text/]]
+            4.  [[UnRTF|http://www.gnu.org/software/unrtf/unrtf.html]]
 
-    3.  7Zip or equivalent (http://www.7-zip.org)
+    3.  [[7Zip or equivalent|http://www.7-zip.org]]
 
 2.  Installation instructions are given for the XAMPP default install environment only. And Prequisite Installation notes below.
     1.  Download and install XAMPP to c:\\xampp by following the directions provided on the XAMPP website. Very easy.
     2.  Download the OpenCats Resume Indexing Tools. Run the executable and accept the default install locations.
     3.  Optionally download 7Zip and install. This will allow you to extract the tar ball and gz files later. If you already have an extractor then you may skip this step.
-    4.  Now you are ready to get OpenCats Download OpenCats - version 0.9.1a [ <http://www.opencats.org> ]
+    4.  Now you are ready to get OpenCats Download OpenCats - version 0.9.1a [[http://www.opencats.org]]
 
 3.  Open tarball (cats-0.9.1.tar.gz) using 7Zip and extract all files to C:\\xampp\\htdocs\\opencats Verify that there is a readme.txt file in the directory C:\\xampp\\htdocs\\opencats. If so you got it right :)
 4.  Launch phpMyAdmin. <http://localhost/phpmyadmin/>

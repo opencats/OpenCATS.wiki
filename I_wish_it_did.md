@@ -1,9 +1,7 @@
----
-title: I wish it did
-permalink: /I_wish_it_did/
----
+##I wish it did..
 
-### I wish it'd just have this feature
+
+#### I wish it'd just have this feature
 
 -   Had customizable skills tracking
     -   If I wanted to track those personnel applying who had Security Clearances and the level of clearance (Secret, Top Secret, TS/SBI etc) Today it is convoluted to 'make' it do it.

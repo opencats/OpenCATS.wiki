@@ -1,10 +1,4 @@
----
-title: Site branding
-permalink: /Site_branding/
----
-
-Simple Site Branding
---------------------
+###Simple Site Branding
 
 Let's go in a modify the login page to reflect your company's name.
 

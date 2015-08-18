@@ -1,7 +1,4 @@
----
-title: What sucks
-permalink: /What_sucks/
----
+###What Sucks?
 
 ### what really sucks about the app today is this
 

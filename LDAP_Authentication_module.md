@@ -1,7 +1,5 @@
----
-title: LDAP Authentication module
-permalink: /LDAP_Authentication_module/
----
+###LDAP Authentication module
+
 
 by libregeek 
 

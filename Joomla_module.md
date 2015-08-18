@@ -1,7 +1,5 @@
----
-title: Joomla module
-permalink: /Joomla_module/
----
+### Joomla module
+
 
 This Joomla Module is currently deprecated as it was available only on Joomla 1.5.x it shoudl be updatable but I no longer run Joomla so have moved to the (far simpler!) Wordpress plugin instead. 
 

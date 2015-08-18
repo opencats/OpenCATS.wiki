@@ -1,7 +1,5 @@
----
-title: License FAQ
-permalink: /License_FAQ/
----
+### License FAQ
+
 
 **what license is OpenCATS distributed under?**
 

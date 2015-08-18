@@ -1,7 +1,4 @@
----
-title: FAQ
-permalink: /FAQ/
----
+###FAQ
 
 -   How to [Install On Microsoft Windows XP](/Install_On_Microsoft_Windows_XP "wikilink")
     -   Follow the above guide if you just want to demo it to see if it will work for you. You should install it on a server Linux or Windows for multi-user or production environments.

@@ -1,7 +1,4 @@
----
-title: How to install Sphinx
-permalink: /How_to_install_Sphinx/
----
+###How to install Sphinx
 
 Two methods;
 

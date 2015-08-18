@@ -1,9 +1,4 @@
----
-title: Diagnostics
-permalink: /Diagnostics/
----
-
-before you post a problem..
+###before you post a problem..
 ---------------------------
 
 -   what version of OpenCATS are you running?
