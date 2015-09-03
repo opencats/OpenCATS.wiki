@@ -13,7 +13,7 @@ contributed by @zoomiest from the OpenCATS forums.
 
 **Extract Contents of Tar Ball **
 
-root@c1:~#tar xvd sphinx-2.1.3-release.tar.gz
+`root@c1:~#tar xvd sphinx-2.1.3-release.tar.gz`
 
 **Configure Sphinx Installer**
 
@@ -25,19 +25,19 @@ NOTE: The command above will set the Directory where Sphinx will be installed "/
 
 **Compile Sphinx Source Code**
 
-root@c1:~#make
+`root@c1:~#make`
 
 **Install Sphinx in Server**
 
-root@c1:~#make install 
+`root@c1:~#make install `
 
 **Configure Environment Settings for Sphinx**
 
-root@c1:~#echo "export PATH=/opt/bin:$PATH" >> ~/.bashrc
+`root@c1:~#echo "export PATH=/opt/bin:$PATH" >> ~/.bashrc`
 
-	root@c1:~#echo "export LD_LIBRARY_PATH=/opt/lib:$LD_LIBRARY_PATH" >> ~/.bashrc
+`root@c1:~#echo "export LD_LIBRARY_PATH=/opt/lib:$LD_LIBRARY_PATH" >> ~/.bashrc`
 
-root@c1:~#source ~/.bashrc
+`root@c1:~#source ~/.bashrc`
 
  NOTE: These commands ensures that Sphinx and its libraries are configured properly. 
 
@@ -209,7 +209,7 @@ The settings identified are normally not edited unless you run out of disk space
 
 This document comes with a sphinx.conf file with the default configuration detailed in section A of this chapter. In order to install that configuration file to sphinx upload the file to the server and execute the following commands:
 
-root@c1:~#cp sphinx.conf /opt/etc/sphinx.conf
+`root@c1:~#cp sphinx.conf /opt/etc/sphinx.conf`
 
 ##Open Cats Configuration
 
@@ -237,9 +237,9 @@ NOTE: This are the parameters related to sphinx in the config.php file in /var/w
 
 This update to Searchd comes with a Search.php file that has been modified to work with open cats. The original Search.php file had some "die" commands that caused that module to exit prematurely. We have commented those lines in the version of the Search.php file that came with this document. To install upload the search.php file in the server. Login as root and execute the following commands:
 
-root@c1:~#cd /root
+`root@c1:~#cd /root`
 
-root@c1:~#cp Search.php /var/www/cats/lib/Search.php
+`root@c1:~#cp Search.php /var/www/cats/lib/Search.php`
 
 NOTE: Copy the new Search.php to /cats/lib/.
 
@@ -247,11 +247,11 @@ NOTE: Copy the new Search.php to /cats/lib/.
 
 The sphinx tarball that was downloaded earlier contains the latest sphinxapi.php file compatible with the version of sphinx we configured. We need to install this in the open cats directory. To do that execute the following commands as user root:
 
-root@c1:~#cd sphinx-2.1.3-release/api
+`root@c1:~#cd sphinx-2.1.3-release/api`
 
-root@c1:~#mkdir /var/www/cats/lib/sphinx_latest
+`root@c1:~#mkdir /var/www/cats/lib/sphinx_latest`
 
-root@c1:~#cp sphinxapi.php /var/www/cats/lib/sphinx_latest/.
+`root@c1:~#cp sphinxapi.php /var/www/cats/lib/sphinx_latest/.`
 
 NOTE: The following commands will create the directory /var/www/cats/lib/sphinx_latest. And copy the latest sphinxapi.php that came with the sphinx installer in that directory. This will now be used by the open cats application.	
 
@@ -259,7 +259,7 @@ NOTE: The following commands will create the directory /var/www/cats/lib/sphinx_
 
 This update comes with some changed sections for config.php, and are detailed separately. document came with a config.php file. This file has already been preconfigured with the settings outlined in section A of this chapter. To install upload config.php in the server. And as user root execute the following commands.
 
-root@c1:~#cp config.php /var/www/cats/.
+`root@c1:~#cp config.php /var/www/cats/.`
 
 NOTE: This command will install config.php in the cats directory.
 
@@ -269,7 +269,7 @@ Indexer is the Sphinx application that creates and index file from the data in t
 
 **1. Running the indexer**
 
-root@c1:~#indexer --all
+`root@c1:~#indexer --all`
 
 NOTE: This command normally takes 1 minute based on the current 4GB size of data. After this has been ran you can proceed with running the searchd application.
 
@@ -277,7 +277,7 @@ NOTE: This command normally takes 1 minute based on the current 4GB size of data
 
 In order to set a cronjob that will run the indexer every 30 minutes execute the following commands:
 
-root@c1:~#crontab -e
+`root@c1:~#crontab -e`
 
 NOTE: This command will open a vim shell it normally has default values like this
 
@@ -333,7 +333,7 @@ NOTE: To be able to edit go to the last line and press the i key. Then add the f
 
 NOTE: Then press esc :wq then enter. This will save the line you added. To verify if the changes you did took effect run this command:
 
-      root@c1:~#crontab -l
+`      root@c1:~#crontab -l`
 
 NOTE: You should get a result similar to this
 
@@ -391,13 +391,13 @@ Indexer now runs and indexes every 30th minute and 59th  minute every hour.
 
 To run searchd login as user root in the server and run the following commands:
 
-root@c1:~# searchd -c /opt/etc/sphinx.conf
+`root@c1:~# searchd -c /opt/etc/sphinx.conf`
 
 or searchd -c /etc/sphinxsearch/sphinx.conf
 
 NOTE: If the you already followed the instructions in the previous chapters and have already ran the indexer command in chapter 6, the searchd command stated here ought to work. To validate if it’s running you can run this command:
 
-root@c1:~#ps –ef|grep searchd
+`root@c1:~#ps –ef|grep searchd`
 
 NOTE: You should get something like this after running the ps –ef|grep searchd command.
 
@@ -413,6 +413,6 @@ NOTE: 21323 is the process ID of the searchd application. Whenever you successfu
 
 In case you need to shutdown searchd application you can run the ps –ef |grep searchd command in the previous section. Get the process id and run this command to kill the searchd application:
 
-root@c1:~#kill -9 21323
+`root@c1:~#kill -9 21323`
 
 NOTE: Where 21323 is the process id that was returned after you did the ps –ef |grep searchd command. This number/value changes every time you run searchd.
