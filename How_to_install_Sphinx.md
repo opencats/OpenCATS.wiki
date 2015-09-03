@@ -1,5 +1,7 @@
 ###How to install Sphinx
 
+##Please note - new guidance is contained here for installing Sphinx https://github.com/opencats/OpenCATS/tree/master/optional-updates/latest-sphinx-search. This supersedes the instructions below. 
+
 Two methods;
 
 the Sphinx package from the original CATS files, and manually using the latest Sphinx
