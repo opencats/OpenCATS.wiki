@@ -1,6 +1,5 @@
 ###Installation Instructions
 
-OpenCATS Installation Procedure Last Revised: --[CATSAdmin](/User:CATSAdmin "wikilink") 09:27, 6 May 2009 (UTC)
 
 ### Requirements
 
@@ -246,53 +245,4 @@ As of CATS 0.9.1 Sphinx integration is available via separate package. Sphinx sp
 
 Download URL: <http://www.opencats.org/downloads/sphinx_for_cats.tar.gz>
 
-### WEB HOSTING for OPENCATS
 
-`   `**`Update` `by` `Jos` `on` `Tue` `May` `06,` `2008` `8:00` `pm`**
-`   For users who want to install CATS on a shared host, there is a big roadblock. You need to have shell access to install/configure the resume parsers. `
-`   If you do not have shell access, I recommend using a VPS or similar machine.`
-
-`Note there are some webhosts who are skilled in accomodating the reuqirements for Opencats;`
-`Are you having trouble finding a hosting company for opencats?`
-`Need help installing and setting up your opencats`
-`I Have a Solution For You`
-`I own a hosting company called Universal Net Visions `[`http://www.universalnetvisions.com`](http://www.universalnetvisions.com)
-`and we host people with opencats and the opencats is up and running great`
-`We also have personal standing by to do the install, setup and upgrade for you`
-`you can reach me throught email at jerimeolmstead@universalnetvisions.com , My msn is gutshot01@hotmail.com or  visite our site and get my cell number off the contact s page and well handle it from there`
-`Thank you`
-`Universal Net Visions`
-`Todays Visions For Tomorrows Future`
-`Owner and CEO`
-`Jerime Olmstead`
-
-* * * * *
-
-### **OPENCATS on Cloud - Amazon EC2**
-
-* * * * *
-
---[Adi](/User:Adi "wikilink") 19:57, 25 November 2010 (UTC)
-
-We are using OPENCATS on Amazon EC2 on Linux. We hosted it for our Staffing team and it works wonderful. This will give access to your OPENCATS via Web. There is no limit on the users and very less charges for an on-demand Linux instance (Approx \$0.085 per hour, the price goes down for reserved instances). No need to worry about running scripts and access rights. You can have your own instance with database in your instance and you can also use this instance for other applications, if you want to.
-
-We can help any other company who want to host OPENCATS on Amazon EC2.
-
-Please visit our website <http://www.exinent.com> or send an email to info@exinent.com
-
-Thanks
-
-Adi
-
-Exinent,LLC
-
-* * * * *
-
-### **OPENCATS - Addition of new modules and hosting services**
-
-* * * * *
-
-
-Hi There,
-
-This is Mayur Shah from Publicity Port. We are adding new modules to CATS and also providing hosting services. We can help you get customized report and even setup user hierarchy. Lets discuss at ceo@publicityport.com. WebSite: http://www.publicityport.com
