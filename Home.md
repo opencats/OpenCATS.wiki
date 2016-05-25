@@ -15,7 +15,7 @@ This free and open application will install on Linux or Windows to manage your r
 
 ### Installation Guides (More are coming)
 * [[Windows XAMPP Installation Tutorial|Install-on-Windows-Tutorial]]
-* [[Install on CentOS7 Tutorial|Install-on-CentOS7-Tutorial]]
+* [[Install on Linux Tutorial. Centos7, Debian8 and Ubuntu16.06|Install-on-Linux-Tutorial.--Centos7,-Debian8-and-Ubuntu16.06]]
 * [[OpenCATS Installation|OpenCATS_Installation]] answers questions specific to the installation and usage of OpenCATS
 
 ### Admin Resources
