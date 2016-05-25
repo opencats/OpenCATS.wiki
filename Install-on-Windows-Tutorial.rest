@@ -30,19 +30,18 @@ Launch phpMyAdmin. http://localhost/phpmyadmin/
 
 In your Web Browser, visit http://localhost/opencats If OpenCATS has been configured correctly, you should see a page that looks like this: 
 
-.. note:: * If you are running OpenCATS locally on your computer, the host address will be localhost.  
-.. note:: * If your server, VPS (some shared hosting too) has a specific address or IP, you will need to enter the specific address in place of localhost to access.
+*Note-If you are running OpenCATS locally on your computer, the host address will be localhost.  
+*Note-If your server, VPS (some shared hosting too) has a specific address or IP, you will need to enter the specific address in place of localhost to access.
 
 .. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/installation-wizard.png
 
 **Step 1 System Connectivity**
 This step makes sure you have the required server environment set up correctly.  
 
-.. note:: Green = good.  
-.. note:: Yellow = OpenCATS will work, but some functions may not.  
-.. warning:: Red = Bad  You can't continue the installation until a server environment issue is fixed.
-
-.. note:: (I am setting up this example instance of OpenCATS in a shared hosting service.  I do not have command line access and can not install the required modules to get rid of the yellow areas.  For this Windows installation tutorial, you should have all green here.)
+*Note-Green = good.  
+*Note-Yellow = OpenCATS will work, but some functions may not.  
+*Note-Red = Bad  You can't continue the installation until a server environment issue is fixed.
+*Note-(I am setting up this example instance of OpenCATS in a shared hosting service.  I do not have command line access and can not install the required modules to get rid of the yellow areas.  For this Windows installation tutorial, you should have all green here.)
 
 I you see all green and/or yellow, click ``Next``
 
@@ -62,9 +61,8 @@ If the SQL information is set up and entered correctly, you should have all gree
 
 For a new installation, select ``New Installation``, then ``next``
 
-.. note:: Demonstration Installation will autopopulate OpenCATS with general example clients, candidates, job orders, etc.  There's no reason to use this in my opinion.
-
-.. note:: Restore installation from backup will be covered in a future tutorial
+*Note-Demonstration Installation will autopopulate OpenCATS with general example clients, candidates, job orders, etc.  There's no reason to use this in my opinion.
+*Note-Restore installation from backup will be covered in a future tutorial
 
 .. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step3.png
 
@@ -72,9 +70,9 @@ For a new installation, select ``New Installation``, then ``next``
 
 **Step 4 Setup resume indexing**
 
-.. note:: This is only is you have root/administrative access, or are in a REALLY flexible shared hosting environment.  Most major shared hosting companies will not install this software for you.  So if you do not have root/administrative access, just skip this step.
+*Note-This is only is you have root/administrative access, or are in a REALLY flexible shared hosting environment.  Most major shared hosting companies will not install this software for you.  So if you do not have root/administrative access, just skip this step.
 
-.. note:: If you are running on a local machine, on a self-hosted server, VPS, or on a web host that will install packages for you, you can use this functionality.  
+*Note-If you are running on a local machine, on a self-hosted server, VPS, or on a web host that will install packages for you, you can use this functionality.  
 
 If you followed the steps above you may safely accept the default locations for Antiword, PDF2Text, HTML2Text and UnRTF.
 
@@ -94,7 +92,7 @@ Choose an option from the Mail Support drop-down bar, fill the necessary informa
 
 Don't forget to set the time zone to your area!
 
-.. warning:: If you forget to set the time zone ALL of the timestamps on every note in OpenCATS will be wrong.  Set the time zone correctly.  You will thank us...
+*Note-If you forget to set the time zone ALL of the timestamps on every note in OpenCATS will be wrong.  Set the time zone correctly.  You will thank us...
 
 Choose the date format you like best
 
@@ -108,7 +106,7 @@ Click ``next``
 
 Runs through the installation process.  You should see a box and some pretty bars moving.  It shouldn't take long.
 
-.. note:: The default username and password are: admin/admin  or admin/cats (all lowercase) depending on your OpenCATS version
+*Note-The default username and password are: admin/admin  or admin/cats (all lowercase) depending on your OpenCATS version
 
 Click ``Start OpenCATS`` for your login screen.
 
