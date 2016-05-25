@@ -100,12 +100,9 @@ Check for success-Apache
 
 * vi /var/www/html/info.php (you can also use nano instead of vi)
 * Type or paste the following into it and save as info.php:
-
-.. literalinclude:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/info.php
-    :linenos:
-    :language: php
-    :lines: 1-5
-
+<?php
+phpinfo();
+?>
 * (Debian/Ubuntu) ``sudo service apache2 restart``
 * (CentOS) ``# systemctl restart httpd.service``
 * In your browser, go to http://192.168.0.100/info.php
