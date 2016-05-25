@@ -51,7 +51,7 @@ CentOS 7
 
 * Now direct your browser to http://192.168.0.100, and you should see the Apache2 placeholder page:
 
-.. image:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/apache1.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/apache1.png
 
 **Installing PHP5**
 
@@ -65,7 +65,7 @@ CentOS 7
 * vi /var/www/html/info.php
 * Type or paste the following into it and save:
 
-.. literalinclude:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/info.php
+.. literalinclude:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/info.php
     :linenos:
     :language: php
     :lines: 1-5
@@ -73,7 +73,7 @@ CentOS 7
 
 * In your browser, go to http://192.168.0.100/info.php
 
-.. image:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/infophp.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/infophp.png
 
 If you see this screen, everything is good.  Proceed. 
 
@@ -119,7 +119,7 @@ Now we set up the permissions on the web server and OpenCATS directories.
 
 Click: ``Installation Wizard``
 
-.. image:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/installation-wizard.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/installation-wizard.png
 
 **Step 1 System Connectivity**
 This step makes sure you have the required server environment set up correctly.  
@@ -133,7 +133,7 @@ This step makes sure you have the required server environment set up correctly.
 I you see all green and/or yellow, click ``Next``
 
 
-.. image:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step1.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step1.png
 
 
 **Step 2 Database connectivity**
@@ -148,7 +148,7 @@ If the MySQL/MariaDB information is set up and entered correctly, you should hav
 
 
 
-.. image:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step2.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step2.png
 
 **Step 3 Loading Data**
 
@@ -159,7 +159,7 @@ For a new installation, select ``New Installation``, then ``next``
 
 .. note:: Restore installation from backup will be covered in a future tutorial
 
-.. image:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step3.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step3.png
 
 
 
@@ -173,7 +173,7 @@ Install the software packages listed (You will have to track them down on the in
 
 Click ``Test configuration`` or ``skip this step``.  If it's all green, proceed.
 
-.. image:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step4.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step4.png
 
 **Step 5 Mail Settings**
 
@@ -181,7 +181,7 @@ OpenCATS can send emails.  If you don't want to use it, you don't have to.  Open
 
 Choose an option from the Mail Support drop-down bar, fill the necessary information in (if you are using it) and click ``Next``
 
-.. image:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step5.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step5.png
 
 **Step 6 Loading extras**
 
@@ -195,7 +195,7 @@ Choose the date format you like best
 
 Click ``next``
 
-.. image:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step6.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step6.png
 
 **Step 7 Finishing installation**
 
@@ -206,14 +206,14 @@ Runs through the installation process.  You should see a box and some pretty bar
 Click ``Start OpenCATS`` for your login screen.
 
 
-.. image:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step7.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step7.png
 
 
 **Success!!**
 
 Your brand new OpenCATS applicant System!
 
-.. image:: ..https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/first-login.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/first-login.png
 
 
 
