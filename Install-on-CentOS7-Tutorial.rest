@@ -145,7 +145,7 @@ This step makes sure you have the required server environment set up correctly.
 
 (I am setting up this example instance of OpenCATS in a shared hosting service.  I do not have command line access and can not install the required modules to get rid of the yellow areas.  If you are running OpenCATS locally on your computer, or you have root access to a server, VPS, etc., you can install these extra modules and should see all green before continuing.)
 
-I you see all green and/or yellow, click ``Next``
+If you see all green and/or yellow, click ``Next``
 
 
 .. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step1.png
