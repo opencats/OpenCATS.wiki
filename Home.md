@@ -12,8 +12,13 @@ This free and open application will install on Linux or Windows to manage your r
 * The [[License FAQ|License_FAQ]] answers some of the more common questions around Opensource OpenCATS Licensing.
 * [[OpenCATS Installation|OpenCATS_Installation]] answers questions specific to the installation and usage of OpenCATS
 
-### Admin Resources
 
+### Installation Guides (More are coming)
+* [[Windows XAMPP Installation Tutorial|Install-on-Windows-Tutorial]]
+* [[Install on CentOS7 Tutorial|Install-on-CentOS7-Tutorial]]
+* [[OpenCATS Installation|OpenCATS_Installation]] answers questions specific to the installation and usage of OpenCATS
+
+### Admin Resources
 * [[How-Tos|How-Tos]] describe in a "cooked book" and step-by-step fashion how to achieve certain results with OpenCATS.
 * [[Development Guidelines|Dev-Guide]] link to topics for developers, access to the SVN repository and the development wiki
 * [[Problem Diagnosis|Diagnostics]] notes contain recommended configuration and processes for investigating suspected product problems.
