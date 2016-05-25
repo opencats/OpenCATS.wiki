@@ -11,7 +11,7 @@ Installation-Unix/Linux Prerequisites
 
 You must have LAMP server software installed and running.
 
-.. note:: mysql and mariadb are basically the same software with different names.  You can use either, just change the commands to the appropriate name.
+*Note-mysql and mariadb are basically the same software with different names.  You can use either, just change the commands to the appropriate name.
 
 **CentOS7-Installing MySQL 5/Mariadb**
 --------------------------------------
@@ -29,7 +29,7 @@ You must have LAMP server software installed and running.
 * sudo apt-get update
 * sudo apt-get install mariadb-server mariadb-client
 
-.. note:: If you are asked to provide a MySQL/MariaDB password, enter it and write it down.  You'll need it later
+*Note-If you are asked to provide a MySQL/MariaDB password, enter it and write it down.  You'll need it later
 
 * sudo mysql_secure_installation
 * Skip to "Securing MySQL/MariaDB" section below.
@@ -37,7 +37,7 @@ You must have LAMP server software installed and running.
 
 Securing MySQL/MariaDB
 ----------------------
-.. note:: In order to log into MariaDB to secure it, we'll need the current password for the root user.  If you've just installed MariaDB, and you haven't set the root password yet, **the password will be blank**, so you should just press enter here.
+*Note-In order to log into MariaDB to secure it, we'll need the current password for the root user.  If you've just installed MariaDB, and you haven't set the root password yet, **the password will be blank**, so you should just press enter here.
 
 * Set root password? [Y/n] Y
 * New password: <--yourmariadbpassword  (Remember this or write it down!)
@@ -57,7 +57,7 @@ Securing MySQL/MariaDB
 * # systemctl start httpd.service
 * # systemctl enable httpd.service
 
-.. note:: CentOS 7.0 uses Firewall-cmd, so we will customize it to allow external access to port 80 (http) and 443 (https).
+*Note-CentOS 7.0 uses Firewall-cmd, so we will customize it to allow external access to port 80 (http) and 443 (https).
 
 * # firewall-cmd --permanent --zone=public --add-service=http 
 * # firewall-cmd --permanent --zone=public --add-service=https
@@ -72,7 +72,7 @@ Securing MySQL/MariaDB
 Check for success-Apache
 ------------------------
 
-.. note:: In this tutorial, we use the hostname server1.example.com with the IP address 192.168.0.100. These settings might differ for you, so you have to replace them where appropriate.
+*Note-In this tutorial, we use the hostname server1.example.com with the IP address 192.168.0.100. These settings might differ for you, so you have to replace them where appropriate.
 
 * Now direct your browser to http://192.168.0.100, and you should see the Apache2 placeholder page:
 
@@ -95,7 +95,7 @@ Check for success-Apache
 **Testing PHP5 / Getting Details About Your PHP5 Installation**
 ---------------------------------------------------------------
 
-.. note:: The document root of the default website is /var/www/html. We will now create a small PHP file (info.php) in that directory and call it in a browser. The file will display lots of useful details about our PHP installation, such as the installed PHP version.
+*Note-The document root of the default website is /var/www/html. We will now create a small PHP file (info.php) in that directory and call it in a browser. The file will display lots of useful details about our PHP installation, such as the installed PHP version.
 
 * vi /var/www/html/info.php (you can also use nano instead of vi)
 * Type or paste the following into it and save as info.php:
@@ -113,7 +113,7 @@ Check for success-Apache
 
 If you see this screen, everything is good.  Proceed. 
 
-.. note:: If you get any PHP errors during the OpenCATS install, this screen can help you see what php modules are installed and loaded.
+*Note-If you get any PHP errors during the OpenCATS install, this screen can help you see what php modules are installed and loaded.
 
 
 **CentOS7-Getting MySQL Support In PHP5**
@@ -138,9 +138,9 @@ If you see this screen, everything is good.  Proceed.
 **Setting up your MySQL/MariaDB database**
 ------------------------------------------
 
-.. note:: This is the backend database that stores all your OpenCATS information.  You likely will NOT be messing with this much after installation unless you choose to.  The login/password you set up here will NOT be the same as your login/password for OpenCATS.
+*Note-This is the backend database that stores all your OpenCATS information.  You likely will NOT be messing with this much after installation unless you choose to.  The login/password you set up here will NOT be the same as your login/password for OpenCATS.
 
-.. note:: Make sure you remember or write down your login/password.  You'll need it in a new minutes.
+*Note-Make sure you remember or write down your login/password.  You'll need it in a new minutes.
 
 * # mysql -u root -p (If that doesn't work, try mysql -u root -yourmariadbpasswordfromearlier)
 * You should see a prompt like this: ``mysql>``
@@ -149,7 +149,7 @@ If you see this screen, everything is good.  Proceed.
 * ``mysql>`` GRANT ALL PRIVILEGES ON `cats`.* TO 'cats'@'localhost' IDENTIFIED BY 'yourmariadbpassword';
 * ``mysql>`` exit
 
-.. note:: Make sure you don't forget the ; on the end of every line!
+*Note-Make sure you don't forget the ; on the end of every line!
 
 **Server and Directory permissions**
 ====================================
@@ -171,14 +171,14 @@ If you see this screen, everything is good.  Proceed.
 
 **CentOS7**
 -----------
-.. note:: Some of these may already be in your repositories.  Perform a ``yum search`` for the packages and install if they are there.  If not, install from the links below.
+*Note-Some of these may already be in your repositories.  Perform a ``yum search`` for the packages and install if they are there.  If not, install from the links below.
 
 * `Antiword <ftp://ftp.pbone.net/mirror/ftp5.gwdg.de/pub/opensuse/repositories/home:/Kenzy:/modified:/C7/CentOS_7/x86_64/antiword-0.37-20.1.x86_64.rpm>`_
 * PdfToText, install Poppler-utils (contains pdftotext): `poppler-utils <ftp://ftp.pbone.net/mirror/ftp.centos.org/7.2.1511/os/x86_64/Packages/poppler-utils-0.26.5-5.el7.x86_64.rpm>`_
 * `html2text <https://pkgs.org/centos-7/epel-x86_64/html2text-1.3.2a-14.el7.x86_64.rpm.html>`_
 * `UnRTF <https://pkgs.org/centos-7/epel-x86_64/unrtf-0.21.9-1.el7.x86_64.rpm.html>`_
 
-.. note:: These software packages may have dependancies.  If you get installation errors, go to the linked pages and research/install the dependancies.
+*Note-These software packages may have dependancies.  If you get installation errors, go to the linked pages and research/install the dependancies.
 * Skip to "Install the OpenCATS software" section
 
 **Debian8/Ubuntu16.06**
@@ -193,7 +193,7 @@ Install the OpenCATS software
 
 *  In your browser, go to localhost/OpenCATS-opencats-0.9.3/  (Or use the address of your server or VPS in place of "localhost").
 
-.. note::  If you have already attempted to install OpenCATS and the installer doesn't load, check to see if there is a file called 'INSTALL_BLOCK' in the OpenCATS directory. Delete it to allow the installer to run.
+*Note- If you have already attempted to install OpenCATS and the installer doesn't load, check to see if there is a file called 'INSTALL_BLOCK' in the OpenCATS directory. Delete it to allow the installer to run.
 
 Click: ``Installation Wizard``
 
@@ -202,8 +202,8 @@ Click: ``Installation Wizard``
 **Step 1 System Connectivity**
 This step makes sure you have the required server environment set up correctly.  
 
-.. note:: Green = good.  
-.. note:: Yellow = OpenCATS will work, but some functions may not.  
+*Note-Green = good.  
+*Note-Yellow = OpenCATS will work, but some functions may not.  
 .. warning:: Red = Bad  You can't continue the installation until a server environment issue is fixed.
 
 (I am setting up this example instance of OpenCATS in a shared hosting service.  I do not have command line access and can not install the required modules to get rid of the yellow areas.  If you are running OpenCATS locally on your computer, or you have root access to a server, VPS, etc., you can install these extra modules and should see all green before continuing.)
@@ -233,9 +233,9 @@ If the MySQL/MariaDB information is set up and entered correctly, you should hav
 
 For a new installation, select ``New Installation``, then ``next``
 
-.. note:: Demonstration Installation will autopopulate OpenCATS with general example clients, candidates, job orders, etc.  There's no reason to use this in my opinion.
+*Note-Demonstration Installation will autopopulate OpenCATS with general example clients, candidates, job orders, etc.  There's no reason to use this in my opinion.
 
-.. note:: Restore installation from backup will be covered in a future tutorial
+*Note-Restore installation from backup will be covered in a future tutorial
 
 .. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step3.png
 
@@ -274,7 +274,7 @@ Click ``next``
 
 Runs through the installation process.  You should see a box and some pretty bars moving.  It shouldn't take long.
 
-.. note:: The default username and password are: admin/admin (all lowercase)
+*Note-The default username and password are: admin/admin (all lowercase)
 
 Click ``Start OpenCATS`` for your login screen.
 
