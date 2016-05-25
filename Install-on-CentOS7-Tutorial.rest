@@ -111,7 +111,20 @@ Now we set up the permissions on the web server and OpenCATS directories.
 
 * # chmod 770 cats/attachments
 
+Install resume indexing tools
+-----------------------------
 
+*Note-Some of these may already be in your repositories.  Perform a ``yum search`` for the packages and install if they are there.  If not, install from the links below.
+
+* `Antiword <ftp://ftp.pbone.net/mirror/ftp5.gwdg.de/pub/opensuse/repositories/home:/Kenzy:/modified:/C7/CentOS_7/x86_64/antiword-0.37-20.1.x86_64.rpm>`_
+* PdfToText, install Poppler-utils (contains pdftotext): `poppler-utils <ftp://ftp.pbone.net/mirror/ftp.centos.org/7.2.1511/os/x86_64/Packages/poppler-utils-0.26.5-5.el7.x86_64.rpm>`_
+* `html2text <https://pkgs.org/centos-7/epel-x86_64/html2text-1.3.2a-14.el7.x86_64.rpm.html>`_
+* `UnRTF <https://pkgs.org/centos-7/epel-x86_64/unrtf-0.21.9-1.el7.x86_64.rpm.html>`_
+
+*Note-These software packages may have dependancies.  If you get installation errors, go to the linked pages and research/install the dependancies.
+
+Install the OpenCATS software
+-----------------------------
 
 *  In your browser, go to localhost/OpenCATS-opencats-0.9.3/  (Or use the address of your server or VPS in place of "localhost").
 
