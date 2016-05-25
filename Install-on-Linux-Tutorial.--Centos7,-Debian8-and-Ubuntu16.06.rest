@@ -103,6 +103,7 @@ Check for success-Apache
 1. <?php
 2. phpinfo();
 3. ?>
+
 * (Debian/Ubuntu) ``sudo service apache2 restart``
 * (CentOS) ``# systemctl restart httpd.service``
 * In your browser, go to http://192.168.0.100/info.php
