@@ -47,7 +47,7 @@ CentOS 7
 * # firewall-cmd --permanent --zone=public --add-service=https
 * # firewall-cmd --reload
 
-*Note-note:: In this tutorial, we use the hostname server1.example.com with the IP address 192.168.0.100. These settings might differ for you, so you have to replace them where appropriate.
+*Note-In this tutorial, we use the hostname server1.example.com with the IP address 192.168.0.100. These settings might differ for you, so you have to replace them where appropriate.
 
 * Now direct your browser to http://192.168.0.100, and you should see the Apache2 placeholder page:
 
