@@ -38,9 +38,12 @@ In your Web Browser, visit http://localhost/opencats If OpenCATS has been config
 **Step 1 System Connectivity**
 This step makes sure you have the required server environment set up correctly.  
 
-*Note-Green = good.  
+*Note-Green = good. 
+ 
 *Note-Yellow = OpenCATS will work, but some functions may not.  
+
 *Note-Red = Bad  You can't continue the installation until a server environment issue is fixed.
+
 *Note-(I am setting up this example instance of OpenCATS in a shared hosting service.  I do not have command line access and can not install the required modules to get rid of the yellow areas.  For this Windows installation tutorial, you should have all green here.)
 
 I you see all green and/or yellow, click ``Next``
