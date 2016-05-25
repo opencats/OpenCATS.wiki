@@ -33,7 +33,7 @@ In your Web Browser, visit http://localhost/opencats If OpenCATS has been config
 .. note:: * If you are running OpenCATS locally on your computer, the host address will be localhost.  
 .. note:: * If your server, VPS (some shared hosting too) has a specific address or IP, you will need to enter the specific address in place of localhost to access.
 
-.. image:: https://github.com/cptr13/OpenCATS_Documentation/tree/master/docs/_static/installation-wizard.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/installation-wizard.png
 
 **Step 1 System Connectivity**
 This step makes sure you have the required server environment set up correctly.  
@@ -46,7 +46,7 @@ This step makes sure you have the required server environment set up correctly.
 
 I you see all green and/or yellow, click ``Next``
 
-.. image:: https://github.com/cptr13/OpenCATS_Documentation/tree/master/docs/_static/step1.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step1.png
 
 **Step 2 Database connectivity**
 
@@ -56,7 +56,7 @@ Click ``Test Database Connectivity``
 
 If the SQL information is set up and entered correctly, you should have all green.  If you see red, something needs to be corrected or set up correctly.
 
-.. image:: https://github.com/cptr13/OpenCATS_Documentation/tree/master/docs/_static/step2.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step2.png
 **Step 3 Loading Data**
 
 
@@ -66,7 +66,7 @@ For a new installation, select ``New Installation``, then ``next``
 
 .. note:: Restore installation from backup will be covered in a future tutorial
 
-.. image:: https://github.com/cptr13/OpenCATS_Documentation/tree/master/docs/_static/step3.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step3.png
 
 
 
@@ -80,7 +80,7 @@ If you followed the steps above you may safely accept the default locations for 
 
 Click ``Test configuration`` or ``skip this step``.  If it's all green, proceed.
 
-.. image:: https://github.com/cptr13/OpenCATS_Documentation/tree/master/docs/_static/step4.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step4.png
 
 **Step 5 Mail Settings**
 
@@ -88,7 +88,7 @@ OpenCATS can send emails.  If you don't want to use it, you don't have to.  Open
 
 Choose an option from the Mail Support drop-down bar, fill the necessary information in (if you are using it) and click ``Next``
 
-.. image:: https://github.com/cptr13/OpenCATS_Documentation/tree/master/docs/_static/step5.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step5.png
 
 **Step 6 Loading extras**
 
@@ -102,7 +102,7 @@ Choose the date format you like best
 
 Click ``next``
 
-.. image:: https://github.com/cptr13/OpenCATS_Documentation/tree/master/docs/_static/step6.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step6.png
 
 **Step 7 Finishing installation**
 
@@ -113,14 +113,14 @@ Runs through the installation process.  You should see a box and some pretty bar
 Click ``Start OpenCATS`` for your login screen.
 
 
-.. image:: https://github.com/cptr13/OpenCATS_Documentation/tree/master/docs/_static/step7.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/step7.png
 
 
 **Success!!**
 
 Your brand new OpenCATS applicant System!
 
-.. image:: https://github.com/cptr13/OpenCATS_Documentation/tree/master/docs/_static/first-login.png
+.. image:: https://github.com/cptr13/OpenCATS_Documentation/blob/master/docs/_static/first-login.png
 
 
 
