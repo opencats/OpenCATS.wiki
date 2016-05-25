@@ -9,7 +9,7 @@ Installation-Unix/Linux Prerequisites
 
 You must have LAMP server software installed and running.
 
-.. note:: mysql and mariadb are basically the same software with different names.  You can use either, just change the commands to the appropriate name.
+*Note-mysql and mariadb are basically the same software with different names.  You can use either, just change the commands to the appropriate name.
 
 CentOS 7
 --------
