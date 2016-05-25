@@ -99,7 +99,7 @@ Check for success-Apache
 *Note-The document root of the default website is /var/www/html. We will now create a small PHP file (info.php) in that directory and call it in a browser. The file will display lots of useful details about our PHP installation, such as the installed PHP version.
 
 * vi /var/www/html/info.php (you can also use nano instead of vi)
-* Type or paste the following into it and save as info.php:
+* Type or paste the following (without the line numbers) into it and save as info.php:
 1. <?php
 2. phpinfo();
 3. ?>
