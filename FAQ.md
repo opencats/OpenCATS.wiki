@@ -1,6 +1,6 @@
 ###FAQ
 
--   How to [Install On Microsoft Windows XP](/Install_On_Microsoft_Windows_XP "wikilink")
+-   How to [[Install On Microsoft Windows XP|Install-on-Windows-Tutorial]]
     -   Follow the above guide if you just want to demo it to see if it will work for you. You should install it on a server Linux or Windows for multi-user or production environments.
 -   Where is the manual?
     -   You can find it in the default installation directory under *docs* and it is called CATS_quickguide.pdf
