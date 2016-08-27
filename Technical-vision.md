@@ -59,11 +59,13 @@ Intrumentation
 # Roadmap
 
 ## Summary
-| Feature                | Status        | Version  |
-| ---------------------- |:-------------:| --------:|
-| Docker                 | DONE          | 0.9.2    |
-| Continuous Integration | DONE          | 0.9.2    |
-| Dependency management  | IN PROGRESS   | ?        |
+| Feature | Status | Version |
+| --- |:---:| ---:|
+| Docker | DONE | 0.9.2 |
+| Continuous Integration | DONE | 0.9.2 |
+| Dependency management | IN PROGRESS | ? |
+| Migrate Simpletest UnitTests to PHPUnit | IN VERIFICATION | ?? |
+| Migrate Simpletest Integration Tests to PHPUnit | IN VERIFICATION | ?? |
 
 ## Migrate Simpletest unit tests and integration tests to PHPUnit, use PHPUnit for further unit testing code
 The latest [simpletest](http://simpletest.org/) release is from January 23rd, 2012. It's not longer maintained. It's not manageable by Composer. This is against our values and principles:
