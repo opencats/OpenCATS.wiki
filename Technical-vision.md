@@ -12,17 +12,34 @@ The purpose of this vision is to support OpenCATS success by:
 * **Facilitating product development** - we need to reduce the efforts required to add more functionality and provide the instrumentation required for making product decisions
 
 # Quality
-Functional tests
-Unit tests
-Continuous integration tools
+## Continuous integration
+Travis
+
+## Testing
+### Unit tests
+PHP Unit
+### Integration tests
+PHP Unit for persistence layer
+### Functional tests
+Behat
+
+## Code quality
 Static code analysis
 
 # Collaboration
-Design
+## Dependency management
+### Composer
 Composer
+### Remove unmaintained dependencies
+### Keep dependencies up to date
+
+## Software Design
 PSR-4 and namespaces
-PHP Unit
+
+## Up to date stack
 PHP 7
+
+## Write code for business logic, reuse open source projects for the rest 
 Silex
 Symfony
 
