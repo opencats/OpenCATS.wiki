@@ -13,7 +13,9 @@ The purpose of this vision is to support OpenCATS success by:
 
 # Quality
 ## Continuous integration
-Travis
+In order to release new version of the product, there are certain activities that must be performed such as building, testing and packaging the release code. That process must be automated and developer agnostic.
+
+At OpenCATS we achieve this by using [TravisCI](https://travis-ci.org/opencats/OpenCATS). For each push to the OpenCATS repository, Travis performs a set of build and tests activities and provides feedback by reporting a green/red build. In case the build is not successful a full log is available to enable developers to fix it. 
 
 ## Testing
 ### Unit tests
@@ -25,6 +27,11 @@ Behat
 
 ## Code quality
 Static code analysis
+
+## Release checklist
+In order to perform a new release, it must pass all the following checklist items:
+* Is the build green?
+* Are new features and bug fixes covered by tests? 
 
 # Collaboration
 ## Dependency management
@@ -42,6 +49,9 @@ PHP 7
 ## Write code for business logic, reuse open source projects for the rest 
 Silex
 Symfony
+
+## Code review process
+
 
 # Product development
 Licensing
