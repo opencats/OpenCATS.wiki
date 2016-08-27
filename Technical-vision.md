@@ -1,10 +1,3 @@
-# Summary
-| Feature                | Status        | Version  |
-| ---------------------- |:-------------:| --------:|
-| Docker                 | DONE          | 0.9.2    |
-| Continuous Integration | DONE          | 0.9.2    |
-| Dependency management  | IN PROGRESS   | ?        |
-
 # Vision
 The purpose of this vision is to support OpenCATS success by:
 * **Improving release quality** - we need to ensure that new releases won't break current functionality
@@ -45,15 +38,16 @@ Composer
 ### Remove unmaintained dependencies
 ### Keep dependencies up to date
 
-## Software Design
-PSR-4 and namespaces
+## Software Design Principles
+## Do it the right way
+http://www.phptherightway.com/
+
+## Only write for the business logic, use OpenSource for the rest
+Write code for business logic, reuse open source projects for the rest 
 
 ## Up to date stack
 PHP 7
 
-## Write code for business logic, reuse open source projects for the rest 
-Silex
-Symfony
 
 ## Code review process
 
@@ -62,5 +56,18 @@ Symfony
 Licensing
 Intrumentation
 
+# Roadmap
 
+## Summary
+| Feature                | Status        | Version  |
+| ---------------------- |:-------------:| --------:|
+| Docker                 | DONE          | 0.9.2    |
+| Continuous Integration | DONE          | 0.9.2    |
+| Dependency management  | IN PROGRESS   | ?        |
 
+## Migrate Simpletest to PHPUnit, use PHPUnit for further unit testing code
+The latest [simpletest](http://simpletest.org/) release is from January 23rd, 2012. It's not manageable by Composer and it must be maintained by ourselves. These breaks 
+
+## PSR-4 and namespaces
+
+## Micro and full stack frameworks
