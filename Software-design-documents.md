@@ -43,4 +43,20 @@ Examples of calculations:
 `user1.getAccessLevel('') returns ACCESS_LEVEL_READ (root securedObject accessLevel requested so users defined access level used)`
 `user2.getAccessLevel('') returns ACCESS_LEVEL_DELETE (root securedObject accessLevel requested so users defined access level used)`
 
-Please comment.
+
+---
+
+Changes made:
+
+changed implementation of Session::getAccessLevel
+Open question: shall we treat default access level for user to be maximum access level?
+checks of access level in modules moved to handle request
+some public modules functions made private (not used out of class)
+menu (tabs/subtabs) access level checks also for secured object name (documented in function).
+What is not finished / needs further development
+
+access level check not added into all places (only where it was used)
+secured object names corrections, simplification
+reading permissions / access levels (ACL) from a configuration file
+tabs/subtabs to be displayed based on permissions also for read only access
+automatic tests for different configuration of permissions
