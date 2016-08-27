@@ -3,3 +3,6 @@
 
 ### Development mailing list
 <https://groups.google.com/forum/#!forum/opencats-dev>
+
+### Design documents
+<https://github.com/opencats/OpenCATS/wiki/Software-design-documents>
