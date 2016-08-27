@@ -23,6 +23,14 @@ Static code analysis
 
 ## Deployment architecture
 
+# Release planing and management
+
+## Release planing
+* Using github Milestones to plan features and fixes to release
+* Using github issue labels to distinguish bugs and features
+* Using waffle.io for visualisation of plans and status
+* Using Tags and releases for release notes
+
 ## Release checklist
 In order to perform a new release, it must pass all the following checklist items:
 * Is the build green?
