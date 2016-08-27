@@ -28,10 +28,15 @@ Behat
 ## Code quality
 Static code analysis
 
+## Deployment architecture
+
 ## Release checklist
 In order to perform a new release, it must pass all the following checklist items:
 * Is the build green?
 * Are new features and bug fixes covered by tests? 
+* Are the steps for releasing to the new version available?
+* Is there a documented rollback process?
+* Does the code requires changes to customer's data? Is there a migration script available?
 
 # Collaboration
 ## Dependency management
