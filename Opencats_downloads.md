@@ -1,5 +1,5 @@
 ###Downloads
-[[The last packaged release|http://downloads.opencats.org/opencats-0.9.1a.tar.gz]]
+[[The last packaged release|https://github.com/opencats/OpenCATS/archive/0.9.3-1.tar.gz]]
 
 Our downloads are in .tar.gz format. If you are on Windows, you can use [[7-zip|http://7-zip.org/]] to decompress them.
 
