@@ -7,18 +7,13 @@ OpenCATS is a free [Applicant Tracking System](http://en.wikipedia.org/wiki/Appl
  ..designed for Recruiters by the recruiting community who need to manage the recruitment process from job posting, candidate application, through to candidate selection and submission.
 This free and open application will install on Linux or Windows to manage your recruiting workflow.
 
-### 
+### Official OpenCATS Documentation
+Please check our end user and installation [Documentation site](http://opencats-documentation.readthedocs.io/)
 
 ### FAQ
 * CATS / OpenCATS /OSATS - [[what's it all about|what's_it_all_about]]
 * The [[FAQ|FAQ]]answers some of the more common questions around OpenCATS.
 * The [[License FAQ|License_FAQ]] answers some of the more common questions around Opensource OpenCATS Licensing.
-* [[OpenCATS Installation|OpenCATS_Installation]] answers questions specific to the installation and usage of OpenCATS
-
-
-### Installation Guides (More are coming)
-* [[Windows XAMPP Installation Tutorial|Install-on-Windows-Tutorial]]
-* [[Install on Linux Tutorial. Centos7, Debian8 and Ubuntu16.06|Install-on-Linux-Tutorial.--Centos7,-Debian8-and-Ubuntu16.06]]
 * [[OpenCATS Installation|OpenCATS_Installation]] answers questions specific to the installation and usage of OpenCATS
 
 ### Admin Resources
@@ -29,13 +24,10 @@ This free and open application will install on Linux or Windows to manage your r
 * Bug tracking - report your bugs and feature requests through GitHub
 
 ### Download Software
-
-
 -   The [[opencats downloads|opencats_downloads]] page has links to all relevant files available today.
 -   The [current development release](https://github.com/opencats/OpenCATS/archive/master.zip) takes minutes to install.
 
 ### Developer projects
-
 * [[LDAP Authentication module|LDAP_Authentication_module]]
 * [[Multi-lingual version|Multi-lingual_version]]
 * [[direct upload from Cats to jobsites|automatic_uploads]]
