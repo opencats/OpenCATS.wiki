@@ -42,6 +42,7 @@ Prerequisites:
 -   PdfToText [ <http://www.foolabs.com/xpdf/> ]
 -   html2text [ <http://www.mbayer.de/html2text/> ]
 -   UnRTF [ <http://www.gnu.org/software/unrtf/unrtf.html> ]
+-   Composer [ <https://getcomposer.org/> ] 
 
 To install GD2 under Ubuntu, execute:
 
@@ -73,22 +74,26 @@ To Install html2text via RPM:
 `tar zxvf cats-0.9.1.tar.gz`
 `ln -s cats-0.9.1 cats`
 
-2) Launch MySQL client and create a new database and user.
+2) Run composer install o the base directory
+`cd cats`
+`composer install`
+
+3) Launch MySQL client and create a new database and user.
 
 `mysql -uroot -p`
 `mysql> CREATE DATABASE cats;`
 `` mysql> GRANT ALL PRIVILEGES ON `cats`.* TO 'cats'@'localhost' IDENTIFIED BY 'password'; ``
 `mysql> EXIT;`
 
-3) Change ownership of the installation directory to the user and group that your web server runs under. This is usually 'apache', 'nobody', or 'www' (you can do a ps -auxww to see what user your web server is running as).
+4) Change ownership of the installation directory to the user and group that your web server runs under. This is usually 'apache', 'nobody', or 'www' (you can do a ps -auxww to see what user your web server is running as).
 
 ` chown apache:apache cats`
 ` chown -R apache:apache cats-x.x.x/`
 ` chmod 770 cats/attachments`
 
-4) Preform any necessary apache configuration changes so that the installation is accessible from a web browser (aliases, virtual hosts, etc.). See apache documentation for how to do this.
+5) Preform any necessary apache configuration changes so that the installation is accessible from a web browser (aliases, virtual hosts, etc.). See apache documentation for how to do this.
 
-5) In a web browser, visit the CATS installer page inside the cats web directory to finish the installation process: \*
+6) In a web browser, visit the CATS installer page inside the cats web directory to finish the installation process: \*
 
 <http://mydomain.com/cats/installwizard.php>
 
@@ -96,11 +101,11 @@ To Install html2text via RPM:
 
 -   Tip: If the installer does not load, check to see if there is a file called 'INSTALL_BLOCK' in the CATS directory. Delete it to allow the installer to be executed.
 
-6) Follow the installer directions to complete the installation.
+7) Follow the installer directions to complete the installation.
 
 If any tests do not pass, check your configuration and requirements fulfillment and refresh the page (hold down shift while refreshing for Firefox and IE to ensure a refresh). You may visit the forum on <http://www.opencats.org/> for support.
 
-7) CATS should now be up and running.
+8) CATS should now be up and running.
 
 ### D) Upgrading from an Earlier Version (Unix/Linux) - In Depth
 
@@ -140,12 +145,16 @@ Where x.x.x is your older version number of CATS.
 
 `ln -s cats-0.9.1 cats`
 
-6) Change ownership of the installation directory to the user and group that your web server runs under. This is usually 'apache', 'nobody', or 'www' (you can do a ps -auxww to see what user your web server is running as).
+6) Run composer install
+`cd cats`
+`composer install`
+
+7) Change ownership of the installation directory to the user and group that your web server runs under. This is usually 'apache', 'nobody', or 'www' (you can do a ps -auxww to see what user your web server is running as).
 
 `chown apache:apache cats`
 `chown -R apache:apache cats-0.9.1/`
 
-7) In a web browser, visit the CATS installer page inside the cats web directory to finish the installation process: \*
+8) In a web browser, visit the CATS installer page inside the cats web directory to finish the installation process: \*
 
 <http://mydomain.com/cats/installwizard.php>
 
@@ -153,7 +162,7 @@ Where x.x.x is your older version number of CATS.
 
 -   Tip: If the installer does not load, check to see if there is a file called 'INSTALL_BLOCK' in the CATS directory. Delete it to allow the installer to be executed.
 
-8) Follow the installer directions to complete the installation. Your database schema will be upgraded automatically.
+9) Follow the installer directions to complete the installation. Your database schema will be upgraded automatically.
 
 If any tests do not pass, check your configuration and requirements fulfillment and refresh the page (hold down shift while refreshing for Firefox and IE to ensure a refresh).
 
@@ -164,6 +173,7 @@ Prerequisites:
 -   WAMP [ <http://www.wampserver.com/en/> ]
 -   Resume Indexing Tools [ <http://www.opencats.org/downloads/setupResumeIndexingTools.exe> ]
 -   WinRAR [ <http://www.rarlab.com/> ]
+-   Composer [ <https://getcomposer.org/> ]
 
 - OR (Power Users) -
 
@@ -175,19 +185,22 @@ Prerequisites:
 -   PdfToText [ <http://www.foolabs.com/xpdf/> ]
 -   html2text [ <http://www.mbayer.de/html2text/> ]
 -   UnRTF [ <http://www.gnu.org/software/unrtf/unrtf.html> ]
+-   Composer [ <https://getcomposer.org/> ]
 -   A tool to extract tar.gz files
 
 Installation instructions are given for the WAMP environment only.
 
 1) Open tarball (cats-0.9.1.tar.gz) under WinRAR and extract all files to c:\\wamp\\www (or your web server's document root folder).
 
-2) Launch phpMyAdmin by clicking on the WAMP icon in your system tray and selecting phpMyAdmin. A web browser will open. In the page that displays, type 'cats' into the textbox under Create new database and click the Create button.
+2) Run `composer install` on your web server's document root folder
 
-3) Enable GD2 by clicking on the WAMP icon in your system tray and selecting 'PHP settings' followed by 'PHP extensions', and selecting 'php_gd2'.
+3) Launch phpMyAdmin by clicking on the WAMP icon in your system tray and selecting phpMyAdmin. A web browser will open. In the page that displays, type 'cats' into the textbox under Create new database and click the Create button.
 
-4) Bring your WAMP server online by clicking on the WAMP icon in your system tray and selecting 'Put Online'.
+4) Enable GD2 by clicking on the WAMP icon in your system tray and selecting 'PHP settings' followed by 'PHP extensions', and selecting 'php_gd2'.
 
-5) In a Web Browser, visit <http://localhost/cats-0.9.1/> . If CATS has been configured correctly, you should see a page that says:
+5) Bring your WAMP server online by clicking on the WAMP icon in your system tray and selecting 'Put Online'.
+
+6) In a Web Browser, visit <http://localhost/cats-0.9.1/> . If CATS has been configured correctly, you should see a page that says:
 
 CATS has not yet been installed, or a previous installation was not completed. Please visit the Installation Wizard to continue.
 
@@ -197,7 +210,9 @@ Follow the link to the Installation Wizard to complete installation. When asked 
 
 1) Open tarball (cats-0.9.1.tar.gz) and extract all files to c:\\wamp\\www (or your web server's document root folder).
 
-2) Launch phpMyAdmin by clicking on the WAMP icon in your system tray and selecting phpMyAdmin. A web browser will open.
+2) Run `composer install` on your web server's document root folder
+
+3) Launch phpMyAdmin by clicking on the WAMP icon in your system tray and selecting phpMyAdmin. A web browser will open.
 
 On the dropdown menu under Database on the left, Choose 'cats'.
 
@@ -205,9 +220,9 @@ Select the 'Export' tab.
 
 Check 'Save as File' at the bottom of the window and press 'Go'. Download and put the resulting SQL file somewhere safe on your computer. you will need this file to restore your database in the event something goes wrong during the upgrade process.
 
-3) Copy the attachments folder from your previous installation of CATS into your new installation of CATS. For example, if you installed CATS 0.8.0 in c:\\wamp\\www\\cats-0.8.0, move c:\\wamp\\www\\cats-0.8.0\\attachments to c:\\wamp\\www\\cats-0.9.1\\attachments.
+4) Copy the attachments folder from your previous installation of CATS into your new installation of CATS. For example, if you installed CATS 0.8.0 in c:\\wamp\\www\\cats-0.8.0, move c:\\wamp\\www\\cats-0.8.0\\attachments to c:\\wamp\\www\\cats-0.9.1\\attachments.
 
-4) In a Web Browser, visit <http://localhost/cats-0.9.1/> . If CATS has been configured correctly, you should see a page that says:
+5) In a Web Browser, visit <http://localhost/cats-0.9.1/> . If CATS has been configured correctly, you should see a page that says:
 
 CATS has not yet been installed, or a previous installation was not completed. Please visit the Installation Wizard to continue.
 
