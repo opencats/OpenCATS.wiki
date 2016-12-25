@@ -1,1 +1,0 @@
-Legacy URL. New Documentation moved to http://opencats-documentation.readthedocs.io/en/latest/install-linux.html
