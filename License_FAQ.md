@@ -3,7 +3,9 @@
 
 **what license is OpenCATS distributed under?**
 
-`     `[`http://www.catsone.com/cpl/CPL.txt`](http://www.catsone.com/cpl/CPL.txt)
+This application is available under two licenses.
+OpenCATS code is under Mozilla Public License 2.0.
+Code from the original ‘CATS Project’ circa 2007 is under CATS Public License Version 1.1a (a modified Mozilla Public License)
 
 **Can we change this license?**
 
