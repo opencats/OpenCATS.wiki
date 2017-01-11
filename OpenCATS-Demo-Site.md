@@ -1,6 +1,6 @@
 ###Demo site(s)
 
-An [OpenCATS](http://demo.opencats.org) test site is available.
+An [OpenCATS](http://demo.opencats.org) test site is available: demo.opencats.org
 
 Log in.  Check it out!  Test it.  Add candidates, job orders, anything you want.
 
