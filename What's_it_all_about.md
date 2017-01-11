@@ -1,6 +1,6 @@
 ###Just the Facts
 
-So - what is this site? Why are you here? Where have all the developers gone? :-)
+So - what is this site? Why are you here? 
 
 Okay - CATS was produced by a company building a Free ATS in a Community/Professional model. Unfortunately the Professional version wasn't sufficiently differentiated from the Community version, therefore they abruptly terminated both projects overnight, removing the support forums and the download links. From then on, the software was to only be available in a SaaS model (an online service) for ever more.
 
