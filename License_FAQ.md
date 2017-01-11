@@ -40,6 +40,6 @@ Sadly, Exhibit B I) restricts one of the freedoms required to be defined as Open
 
 Not entirely. A few examples;
 
-- integration into Joomla! In this case, Joomla is a completely separate GPL project, and the CATS module simply polls the backend MySQL databases for CATS. Whilst it does fall logically into the OpenCATS project, the CATS module remains Open Source.
+- integration into Joomla! In this case, Joomla is a completely separate GPL project, and the CATS module simply polls the backend MySQL databases for CATS. Whilst it does fall logically into the OpenCATS project, the CATS module remains Open Source.  One of the OpenCATS goals is to works towards getting the software completely under the MPL and away from the CPL.  
 
 - Similarly, separate backend reporting packages could easily poll the same shared MySQL database.
