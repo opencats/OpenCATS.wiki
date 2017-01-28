@@ -1,8 +1,9 @@
 # Vision
-The purpose of this vision is to support OpenCATS success by:
-* **Improving release quality** - we need to ensure that new releases won't break current functionality
-* **Encouraging developer collaboration** - we need to enable developers to contribute to the project 
-* **Facilitating product development** - we need to reduce the efforts required to add more functionality and provide the instrumentation required for making product decisions
+
+Our technical vision is built on the following pillars:
+* **Improving release quality** - new releases should be well tested and do not break functionality
+* **Encouraging developer collaboration** - it should be easy for developers to contribute to the project 
+* **Facilitating product development** - instrumentation for making product decisions should be available
 
 # Quality
 ## Continuous integration
