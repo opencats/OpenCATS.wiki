@@ -12,7 +12,13 @@
 
 ## Releases
 ### 1.0.0
+
+### 0.9.6
+
 ### 0.9.5
+#### Symfony
+
+#### Replace Simpletest/Behat with Codeception
 Migrate Simpletest unit tests and integration tests to PHPUnit, use PHPUnit for further unit testing code
 The latest [simpletest](http://simpletest.org/) release is from January 23rd, 2012. It's not longer maintained. It's not manageable by Composer. This is against our values and principles:
 * We can't focus on writing the code that matters (business logic, product code) as we need to maintain our library for ourselves
