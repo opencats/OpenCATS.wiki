@@ -63,28 +63,3 @@ PHP 7
 # Product development
 Licensing
 Intrumentation
-
-# Roadmap
-
-## Summary
-| Feature | Status | Version |
-| --- |:---:| ---:|
-| Docker | DONE | 0.9.2 |
-| Continuous Integration | DONE | 0.9.2 |
-| Dependency management | IN PROGRESS | ? |
-| Migrate Simpletest UnitTests to PHPUnit | IN VERIFICATION | ?? |
-| Migrate Simpletest Integration Tests to PHPUnit | IN VERIFICATION | ?? |
-
-## Migrate Simpletest unit tests and integration tests to PHPUnit, use PHPUnit for further unit testing code
-The latest [simpletest](http://simpletest.org/) release is from January 23rd, 2012. It's not longer maintained. It's not manageable by Composer. This is against our values and principles:
-* We can't focus on writing the code that matters (business logic, product code) as we need to maintain our library for ourselves
-* Does not encourage other developers collaboration as it uses legacy stack 
-* Is not managed by Composer
-
-The solution is to use PHPUnit, which is stable, widely accepted, manageable by composer and plays well with other open source projects such as mocking libraries. 
-
-## PSR-4 and namespaces
-
-## Micro and full stack frameworks
-Silex
-Symfony
