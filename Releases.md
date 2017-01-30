@@ -2,11 +2,11 @@
 
 ## Summary
 | Version | Feature | Status |
-| --- |:---:| ---:|
+| ---:| --- |:---:|
 | 0.9.2 | Docker | DONE |
 | 0.9.2 | Continuous Integration | DONE |
 | 0.9.3 | Dependency management | DONE |
-| 0.9.4 | Features: Duplicate checking | In progress |
+| 0.9.4 | [Duplicate checking](https://github.com/opencats/OpenCATS/pull/168) <br/>[Display number of candidates in job order pipeline](https://github.com/opencats/OpenCATS/pull/206) <br /> [Filled positions cannot hire](https://github.com/opencats/OpenCATS/pull/209)<br/> [Job Order Layout for extra fields](https://github.com/opencats/OpenCATS/pull/210)<br /> [Job Order pipeline with hot job and submitted job links](https://github.com/opencats/OpenCATS/pull/212) | In progress |
 | 0.9.5 | Symfony, Replace Simpletest with Codeception | IN PROGRESS |
 | 1.0.0 | First 100% OpenSource release | PLANNED |
 
