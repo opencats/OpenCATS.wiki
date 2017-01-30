@@ -30,7 +30,6 @@ The solution is to use PHPUnit, which is stable, widely accepted, manageable by 
 
 ### 0.9.4
 #### Content
-* [Duplicate checking](https://github.com/opencats/OpenCATS/pull/168)
 * [Display number of candidates in job order pipeline](https://github.com/opencats/OpenCATS/pull/206)
 * [Filled positions cannot hire](https://github.com/opencats/OpenCATS/pull/209)
 * [Job Order Layout for extra fields](https://github.com/opencats/OpenCATS/pull/210)
