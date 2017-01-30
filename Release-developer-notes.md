@@ -29,4 +29,21 @@ The solution is to use PHPUnit, which is stable, widely accepted, manageable by 
 
 
 ### 0.9.4
-### 0.9.3
+#### Content
+[Duplicate checking](https://github.com/opencats/OpenCATS/pull/168)
+[Display number of candidates in job order pipeline](https://github.com/opencats/OpenCATS/pull/206)
+[Filled positions cannot hire](https://github.com/opencats/OpenCATS/pull/209)
+[Job Order Layout for extra fields](https://github.com/opencats/OpenCATS/pull/210)
+[Job Order pipeline with hot job and submitted job links](https://github.com/opencats/OpenCATS/pull/212) 
+
+### Steps for migration from 0.9.3 
+(Draft)
+Backup 
+Download code
+How to patch code
+How to execute DB updates
+How to verify that's working
+How to rollback
+How to submit bugs and get support 
+
+
