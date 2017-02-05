@@ -1,5 +1,5 @@
 ---
-##  Candidate Applicant Tracking System - OpenCATS
+##  Open Candidate Applicant Tracking System - OpenCATS
 
 ### What is OpenCATS?
 
