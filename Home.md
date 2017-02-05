@@ -11,7 +11,7 @@ This free and open application will install on Linux or Windows to manage your r
 Please check our end user and installation [Documentation site](http://opencats-documentation.readthedocs.io/)
 
 ### FAQ
-* CATS / OpenCATS - [[what's it all about|what's_it_all_about]]
+* CATS / OpenCATS - [What's it all about](http://opencats-documentation.readthedocs.io/en/latest/introduction.html)
 * The [FAQ](http://opencats-documentation.readthedocs.io/en/latest/faq.html) answers some of the more common questions around OpenCATS.
 * The [License FAQ](http://opencats-documentation.readthedocs.io/en/latest/preface.html#legal-information-license-faq) answers some of the more common questions around Opensource OpenCATS Licensing.
 * [OpenCATS Installation Documentation](http://opencats-documentation.readthedocs.io/en/latest/index.html) provides a comprehensive, step-by-step walkthrough of installing OpenCATS in Windows, Linux and shared-hosting environments.
