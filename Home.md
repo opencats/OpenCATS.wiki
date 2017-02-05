@@ -12,7 +12,7 @@ Please check our end user and installation [Documentation site](http://opencats-
 
 ### FAQ
 * CATS / OpenCATS - [[what's it all about|what's_it_all_about]]
-* The [[FAQ|FAQ]] answers some of the more common questions around OpenCATS.
+* The [FAQ](http://opencats-documentation.readthedocs.io/en/latest/faq.html) answers some of the more common questions around OpenCATS.
 * The [License FAQ](http://opencats-documentation.readthedocs.io/en/latest/preface.html#legal-information-license-faq) answers some of the more common questions around Opensource OpenCATS Licensing.
 * [OpenCATS Installation Documentation](http://opencats-documentation.readthedocs.io/en/latest/index.html) provides a comprehensive, step-by-step walkthrough of installing OpenCATS in Windows, Linux and shared-hosting environments.
 
