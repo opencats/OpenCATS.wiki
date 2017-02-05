@@ -20,7 +20,6 @@ Please check our end user and installation [Documentation site](http://opencats-
 * [[How-Tos|How-Tos]] describe in a "cooked book" and step-by-step fashion how to achieve certain results with OpenCATS.
 * [[Development Guidelines|Dev-Guide]] link to topics for developers, access to the SVN repository and the development wiki
 * [[Problem Diagnosis|Diagnostics]] notes contain recommended configuration and processes for investigating suspected product problems.
-* [[Bundled Scripts|Scripts]] describe the scripts provided in the base CATS package
 * Bug tracking - report your bugs and feature requests through GitHub
 
 ### Download Software
