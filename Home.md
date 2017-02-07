@@ -30,4 +30,4 @@ Please check our end user and installation [Documentation site](http://opencats-
 * [Short overview of the OpenCATS source code](http://opencats-documentation.readthedocs.io/en/latest/shortdevguide.html)
 * [[LDAP Authentication module|LDAP_Authentication_module]]
 * [[Multi-lingual version|Multi-lingual_version]]
-* [[direct upload from Cats to jobsites|automatic_uploads]]
+* [[direct upload from OpenCats to jobsites|automatic_uploads]]
