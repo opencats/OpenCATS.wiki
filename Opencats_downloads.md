@@ -8,7 +8,7 @@ OpenCATS is web software.  It requires a *AMP stack to run.  It can be easily in
 * Linux PC-Yes
 * Linux or Windows server or VPS-Yes
 * Shared hosting environment-Of course...yes
-* Mac-Almost positive
+* Mac-Pretty sure.
 
 
 
