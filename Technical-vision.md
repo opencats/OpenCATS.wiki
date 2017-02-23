@@ -24,9 +24,9 @@ Static code analysis
 
 ## Deployment architecture
 
-# Release planing and management
+# Release planning and management
 
-## Release planing
+## Release planning
 * Using github Milestones to plan features and fixes to release
 * Using github issue labels to distinguish bugs and features
 * Using waffle.io for visualisation of plans and status
