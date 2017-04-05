@@ -1,0 +1,1 @@
+<https://github.com/opencats/OpenCATS/wiki/Dev-Guide-to-migrate-Legacy-to-Symfony>
