@@ -24,6 +24,14 @@ clientID = 329
 
 Translation: index.php sends the URL to the “clients” module. The clients module processes the action “show” for clientID 329. We want to display details of client 239.
 
+# Version 0.9.4
+This version aims to provide a bridge between Symfony and the legacy code so that the legacy code can be migrated little by little without requiring to rewrite the whole app at a single shot.
+
+In this version, there are no significant changes to the Legacy URLs and the way they are managed from a user point of view. From the request flow, there is an important change. In this version all requests go through a Symfony's front controller. 
+
+
+
+
 # Decisions
 In order to simplify deployment and installation, the default mode for running OpenCATS will be docker (on all platform). 
 
@@ -32,10 +40,6 @@ In order to simplify deployment and installation, the default mode for running O
 What's causing the issue? Mainly selenium and the PHP frameworks being used do not play well nor work reliable with:
 * code that's using blocking javascript alert and confirm functions
 * code that's using iframes
-
-# How Legacy OpenCATS and Symfony OpenCATS work together?
-
-# How to migrate code from legacy folders to OpenCATS
 
 
 
