@@ -29,13 +29,14 @@ This version aims to provide a bridge between Symfony and the legacy code so tha
 
 In this version, there are no significant changes to the Legacy URLs and the way they are managed from a user point of view. From the request flow, there is an important change. In this version all requests go through a Symfony's front controller. 
 
-
-
-
 # Decisions
 In order to simplify deployment and installation, the default mode for running OpenCATS will be docker (on all platform). 
 
 # Migration challenges
+## Configuration
+Symfony configuration is managed by a set of yml files while the legacy application utilizes config.php. The first attempt was to migrate all config.php variables to the parameters.yml but it resulted to be a huge task. In order to solve this issue and also following the recommendations of https://12factor.net/, all values were replace with environment variables which are now injectable through docker-compose by replacing the .env file in the folder where the docker-compose file is executed. 
+
+## Functional test code
 90% of the time is spent on updating test code. 
 What's causing the issue? Mainly selenium and the PHP frameworks being used do not play well nor work reliable with:
 * code that's using blocking javascript alert and confirm functions
