@@ -29,6 +29,15 @@ This version aims to provide a bridge between Symfony and the legacy code so tha
 
 In this version, there are no significant changes to the Legacy URLs and the way they are managed from a user point of view. From the request flow, there is an important change. In this version all requests go through a Symfony's front controller. 
 
+# What's changed?
+* A new docker image: this is required to load the symfony requirements + nginx configuration for the FrontController pattern
+* config.php was changed to get variables from environment, to allow configuring symfony app and legacy configuration from the docker image
+* Changes to all include paths: A new constant called LEGACY_ROOT is prepended to all paths for compatibility
+* Removal of index.php and ajax.php entry points, they are now functions in LegacyController
+* All assets (css, images, javascripts) were relocated into the public assets folder
+* Base composer.json and composer.lock are removed (all migrated to composer.json and composer.lock in Symfony structure)
+* Behat and PHPUnit tests were standardized into a unified testing framework: Codeception and moved out of their legacy structure to Symfony's. 
+
 # Decisions
 In order to simplify deployment and installation, the default mode for running OpenCATS will be docker (on all platforms). 
 
