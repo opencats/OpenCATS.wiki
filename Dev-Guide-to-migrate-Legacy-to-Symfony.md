@@ -33,7 +33,9 @@ In this version, there are no significant changes to the Legacy URLs and the way
 In order to simplify deployment and installation, the default mode for running OpenCATS will be docker (on all platform). 
 
 # Migration challenges
-## Configuration
+
+
+## Configuration 
 Symfony configuration is managed by a set of yml files while the legacy application utilizes config.php. The first attempt was to migrate all config.php variables to the parameters.yml but it resulted to be a huge task. In order to solve this issue and also following the recommendations of https://12factor.net/, all values were replace with environment variables which are now injectable through docker-compose by replacing the .env file in the folder where the docker-compose file is executed. 
 
 ## Functional test code
