@@ -52,5 +52,7 @@ What's causing the issue? Mainly selenium and the PHP frameworks being used do n
 * code that's using blocking javascript alert and confirm functions
 * code that's using iframes
 
-
+# Further performance improvements?
+1. https://tideways.io/profiler/blog/5-ways-to-optimize-symfony-baseline-performance
+1. http://symfony.com/doc/current/performance.html
 
