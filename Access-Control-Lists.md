@@ -1,47 +1,52 @@
 # Access control lists
 
-We are working on a feature to be able to define access level per different objects based on user's role.
-As a field for role we plan to use existing userCategory, that is in OpenCATS based on License not used (category 'careerportal' or has similar functionality to role.
+OpenCATS contains feature that allows to define which access level has role (user) for an object.
+User is created with for example access level `ACCESS_LEVEL_READ`. Without definition of access level map, user has access only to objects (functionalities) where is required access level ACCESS_LEVEL_READ; when higher access level is required (for example ACCESS_LEVEL_EDIT), user is not allowed to access such object / functionality.
 
-It is planed to make the feature backward compatible, that is when accessLevel configuration not defined, then defined accessLevel per user is used.
-When configuration userCategory -> securedObject -> accessLevel is defined, then accessLevel is calculated based on category where user is defined.
+Without definition of `ACCESS_LEVEL_MAP`, it works as before, that is based on access level defined for user.
+When configuration userCategory -> securedObject -> accessLevel is defined, then accessLevel is calculated based on category (role) that user has assigned.
 
+If we need user to have `ACCESS_LEVEL_EDIT` for example for candidates, without ACL, we have to define `ACCESS_LEVEL_EDIT` for user. Unfortunately, user has then also edit access to job orders for example.
 
-Currently we published on github first step, we have replaced of usage $accessLevel directly using calculation of access level in funcion in session with parameter securedObjectName.
-We changed signature CATSSession.getAccessLevel() to CATSSession.getAccessLevel($securedObjectName), made CATSSession.accessLevel unavailable and replaced all usage of CATSSession.accessLevel with CATSSession.getAccessLevel($securedObjectName)
+To restrict access level edit only for candidates, we need to define ACL map and then keep user in `ACCESS_LEVEL_READ`.
 
-Please check current status and comment at this pull request: https://github.com/AnritsuSolutionsSK/OpenCATS/pull/1
+Access level map is configured in `const ACCESS_LEVEL_MAP` in form:
+```
+<role> -> <secured object> -> <access level>
+```
 
-Further steps planed:
-to get rid off all direct usage of $accessLevel with calculation of access level for securedObjectName.
-to add implementation of support for access level configuration for user category and secured object
-to correct securedObjectNames on places where is not properly defined.
-For 1st step it is necessary to re-implement some generic functionality, any comments are for that step welcome.
+example of such map:
+```
+const ACCESS_LEVEL_MAP = array(
+...
+    'recruiter' => array(
+        'calendar' => ACCESS_LEVEL_EDIT,
+        'candidates'=> ACCESS_LEVEL_EDIT,
+        'candidates.add'=> ACCESS_LEVEL_DISABLED
+    ),
+...
+);
+```
+this map allows user in 'recruiter' role to manage calendar functionalities with minimum level `ACCESS_LEVEL_EDIT`; allows to manage candidates functionalities with minimum level `ACCESS_LEVEL_EDIT` but has disabled functionality for adding candidates (`'candidates.add'=> ACCESS_LEVEL_DISABLED`)
 
-Overview of configuration:
+Another example is for role candidate, that has access only to joborders. User can have access level `ACCESS_LEVEL_READ` and we can restrict defining following map:
 
-`        $permissions = array();`
+```
+const ACCESS_LEVEL_MAP = array(
+...
+    'candidate' => array(
+        ACL::SECOBJ_ROOT => ACCESS_LEVEL_DISABLED,
+        'joborders' => ACCESS_LEVEL_READ,
+    ),
+...
+);
+```
+`ACL::SECOBJ_ROOT` means that user with such role has `ACCESS_LEVEL_DISABLED` to all objects / functionalities; then user has `ACCESS_LEVEL_READ` to 'joborders' and also it's sub-objects ('joborders.*')
 
-        `$permissions['role1']['candidates']                             = ACCESS_LEVEL_MULTI_SA;`
-        `$permissions['role1']['candidates.logActivityChangeStatus']     = ACCESS_LEVEL_DELETE;`
-        `$permissions['role1']['candidates.addCandidate']                = ACCESS_LEVEL_READ;`
-        `$permissions['role1']['calendar']                               = ACCESS_LEVEL_READ;`
+Configuration is defined in config.php (for version 0.9.4). For later releases it is proposed to be moved to extra ACL.php file, so for forward compatibility, it is advised to add `include_once("./configACL.php");` into config.php file instead of direct definition in that file.
 
-        `$permissions['role2']['candidates']                             = ACCESS_LEVEL_MULTI_SA;`
-        `$permissions['role2']['candidates.addCandidate']                = ACCESS_LEVEL_EDIT;`
-        `$permissions['role2']['calendar']                               = ACCESS_LEVEL_DISABLED;`
-
-Overview of calculation:
-`User1 has defined accessLevel=ACCESS_LEVEL_READ and has category=role1.`
-`User2 has defined accessLevel=ACCESS_LEVEL_DELETE and has category=role2.`
-
-Examples of calculations:
-
-`user1.getAccessLevel('candidates.logActivityChangeStatus') returns ACCESS_LEVEL_DELETE`
-`user2.getAccessLevel('candidates.logActivityChangeStatus') returns ACCESS_LEVEL_MULTI_SA (reused accessLevel from 'parent' category='candidates')`
-`user1.getAccessLevel('contacts') returns ACCESS_LEVEL_READ (category for role not defined so users defined access level used)`
-`user1.getAccessLevel('') returns ACCESS_LEVEL_READ (root securedObject accessLevel requested so users defined access level used)`
-`user2.getAccessLevel('') returns ACCESS_LEVEL_DELETE (root securedObject accessLevel requested so users defined access level used)`
+Role is defined in (existing) userCategory field, that was used for 'careerportal' functionality for similar purpose to role.
+So if user shall use access level of role, user shall have assigned proper category. When more categories are assigned to user, only first one is checked.
 
 
 ---
