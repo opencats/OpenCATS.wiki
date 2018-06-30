@@ -78,6 +78,7 @@ When image running, it is necessary to initialize DB schema and configure openCA
 It is possible to run opencats also in development mode, when sources are on host computer and web server is in docker.
 Slightly modified Dockerfile (php environment with pre-installed libraries) and docker-compose.yml is necessary
 ```Dockerfile
+FROM php:5.5-apache
 RUN apt-get update && \
     apt-get install -y \
         libfreetype6-dev \
@@ -108,11 +109,11 @@ RUN rm -rf /var/lib/apt/lists/*
 RUN ln -s /usr/include/x86_64-linux-gnu/gmp.h /usr/include/gmp.h
 
 RUN docker-php-ext-configure ldap --with-libdir=lib/x86_64-linux-gnu/ && \
+    docker-php-ext-install ldap && \
     docker-php-ext-configure mysql --with-mysql=mysqlnd && \
     docker-php-ext-configure mysqli --with-mysqli=mysqlnd && \
     docker-php-ext-install mysqli && \
     docker-php-ext-install mysql && \
-    docker-php-ext-install ldap && \
     docker-php-ext-install soap && \
     docker-php-ext-install intl && \
     docker-php-ext-install mcrypt && \
