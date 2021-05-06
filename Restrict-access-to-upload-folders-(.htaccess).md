@@ -52,12 +52,18 @@ Generally, htaccess is owned by the web process (www-data or apache) however in 
 `AddHandler cgi-script .php .php2 .php3 .php4 .php5 .php6 .php7 .php8 .php9 .pl .py .js .jsp .asp .htm .html .$`  
 
 `Options -ExecCGI -Indexes`  
-`<FilesMatch "\.([Pp][Dd][Ff]|[Dd][Oo][Cc][Xx]?|[Rr][Tt][Ff]|[Oo][Dd][Ff]|[Tt][Xx][Tt]|[Ww][Pp][Dd])$">`  
+
+
+`#grant access if word-processing format`  
+`<FilesMatch "\.([Pp][Dd][Ff]|[Dd][Oo][Cc][Xx]?|[Rr][Tt][Ff]|[Oo][Dd][Tt]|[Tt][Xx][Tt]|[Ww][Pp][Dd])$">`  
         `Require all granted`  
 `</FilesMatch>`  
+
+`#deny access for double file extensions`  
 `<FilesMatch ".*\.([^.]+)\.([a-zA-Z0-9]+)$">`  
-`Require all denied`  
-`</FilesMatch>`  
+        `Require all denied`  
+`</FilesMatch>`
+
 
 
 
