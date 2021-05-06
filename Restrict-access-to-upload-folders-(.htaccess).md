@@ -45,6 +45,7 @@ Generally, htaccess is owned by the web process (www-data or apache) however in 
 `</FilesMatch>`  
 
 ### On Apache 2.4 the syntax changes - therefore
+*untested as yet - anyone able to confirm?
 
 `IndexIgnore *`  
 `# Disable script execution`  
