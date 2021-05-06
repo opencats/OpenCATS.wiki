@@ -19,6 +19,8 @@ I would set htaccess to be r/w by owner (root) and read by group/world
 
 Generally, htaccess is owned by the web process (www-data or apache) however in this instance as opencats will not rewrite it, it's more secure if .htaccess is owned and writable by root only. 
 
+### for Apache 2.2
+
  `# Don't list directory contents`  
  `IndexIgnore *`  
 `# Disable script execution`  
@@ -42,27 +44,22 @@ Generally, htaccess is owned by the web process (www-data or apache) however in 
 `Deny from all`  
 `</FilesMatch>`  
 
-### Notes 
-Note the syntax for htaccess changed from Apache 2.2 to Apache 2.4 - so use the correct syntax for your version of apache. Examples of the change in syntax; 
+### On Apache 2.4 Version this would be
 
-On Apache 2.2 Version
+the htaccess file for apache 2.4 should be;
 
-`<Directory /var/www/html> `  
-`Options Indexes Includes FollowSymLinks MultiViews `  
-`AllowOverride All`  
-`Order allow,deny`  
-`Allow from all `  
-`</Directory>` 
+`IndexIgnore *`  
+`# Disable script execution`  
+`AddHandler cgi-script .php .php2 .php3 .php4 .php5 .php6 .php7 .php8 .php9 .pl .py .js .jsp .asp .htm .html .$`  
 
-On Apache 2.4 Version this would be
+`Options -ExecCGI -Indexes`  
+`<FilesMatch "\.([Pp][Dd][Ff]|[Dd][Oo][Cc][Xx]?|[Rr][Tt][Ff]|[Oo][Dd][Ff]|[Tt][Xx][Tt]|[Ww][Pp][Dd])$">`  
+        `Require all granted`  
+`</FilesMatch>`  
+`<FilesMatch ".*\.([^.]+)\.([a-zA-Z0-9]+)$">`  
+`Require all denied`  
+`</FilesMatch>`  
 
-`<Directory /var/www/html>`  
 
-`Options Indexes Includes FollowSymLinks MultiViews`  
-`AllowOverride All`  
-`Require all granted`  
-`</Directory>`  
-
-**Please ensure you are using the correct syntax.**
 
 **Finally of course - test, test, test.. once you add your htaccess file, please try to upload valid and invalid files.**
