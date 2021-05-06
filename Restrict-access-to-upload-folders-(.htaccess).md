@@ -4,11 +4,11 @@ This is syntax for an Apache webserver.
 
 ## 1. Ownership
 
-Ensure your upload directory is owned by whatever process runs your web server (usually www-data or apache) - and ensure permissions are set to 755 AND NOT 777!  
+Ensure your upload directories are owned by whatever process runs your web server (usually www-data or apache) - and ensure permissions are set to 666 (read/write for all, no execute) - 755 if this causes problems, and never 777!  
 
   
 `chown apache:apache -R uploads/`  
-`chmod 755 -R uploads/`  
+`chmod 666 -R uploads/`  
 
 
 I would set htaccess to be r/w by owner (root) and read by group/world
