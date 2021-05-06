@@ -44,9 +44,7 @@ Generally, htaccess is owned by the web process (www-data or apache) however in 
 `Deny from all`  
 `</FilesMatch>`  
 
-### On Apache 2.4 Version this would be
-
-the htaccess file for apache 2.4 should be;
+### On Apache 2.4 the syntax changes - therefore
 
 `IndexIgnore *`  
 `# Disable script execution`  
