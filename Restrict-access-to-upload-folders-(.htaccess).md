@@ -9,7 +9,7 @@ e.g.
 `chown apache:apache -R uploads/`
 `chmod 755 -R uploads/`
 
-2. .htaccess ## 
+2. .htaccess ##
 `# Don't list directory contents`
 `IndexIgnore *`
 `# Disable script execution`
