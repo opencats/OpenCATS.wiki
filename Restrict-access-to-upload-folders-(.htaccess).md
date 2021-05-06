@@ -11,44 +11,67 @@ e.g.
 `chmod 755 -R uploads/`
 
 ## 2 .htaccess 
-`# Don't list directory contents`
-`IndexIgnore *`
-`# Disable script execution`
-`AddHandler cgi-script .php .php2 .php3 .php4 .php5 .php6 .php7 .php8 .php9 .pl .py .js .jsp .asp .htm .html .shtml .sh .cgi`
-`Options -ExecCGI -Indexes`
+> `# Don't list directory contents` 
+>
+> `IndexIgnore *` 
+>
+> `# Disable script execution`
+>
+> `AddHandler cgi-script .php .php2 .php3 .php4 .php5 .php6 .php7 .php8 .php9 .pl .py .js .jsp .asp .htm .html .shtml .sh .cgi`
+>
+> `Options -ExecCGI -Indexes`
 
-`# Only the following file extensions are allowed (pdf, rtf, odf, doc, docx, txt, wpd)
-`Order Allow,Deny`
-`Deny from all`
-`<FilesMatch "\.([Pp][Dd][Ff]|[Dd][Oo][Cc][Xx]?|[Rr][Tt][Ff]|[Oo][Dd][Ff]|[Tt][Xx][Tt]|[Ww][Pp][Dd])$">`
-`Allow from all`
-`</FilesMatch>`
+> `# Only the following file extensions are allowed (pdf, rtf, odf, doc, docx, txt, wpd)
+>
+> `Order Allow,Deny`
+>
+> `Deny from all`
+>
+> `<FilesMatch "\.([Pp][Dd][Ff]|[Dd][Oo][Cc][Xx]?|[Rr][Tt][Ff]|[Oo][Dd][Ff]|[Tt][Xx][Tt]|[Ww][Pp][Dd])$">`
+>
+> `Allow from all`
+>
+> `</FilesMatch>`
 
+>
 
-`# Block double extensions from being uploaded or accessed
-`<FilesMatch ".*\.([^.]+)\.([a-zA-Z0-9]+)$">`
-`Order Deny,Allow`
-`Deny from all`
-`</FilesMatch>`
+> `# Block double extensions from being uploaded or accessed
+>
+> `<FilesMatch ".*\.([^.]+)\.([a-zA-Z0-9]+)$">`
+>
+> `Order Deny,Allow`
+>
+> `Deny from all`
+>
+> `</FilesMatch>`
 
 ###Notes 
 Note the syntax for htaccess changed from Apache 2.2 to Apache 2.4 - so use the correct syntax for your version of apache. Examples of the change in syntax; 
 
 On Apache 2.2 Version
 
-`<Directory /var/www/html> `
-`Options Indexes Includes FollowSymLinks MultiViews `
-`AllowOverride All`
-`Order allow,deny`
-`Allow from all `
-`</Directory>`
+> `<Directory /var/www/html> `
+>
+> `Options Indexes Includes FollowSymLinks MultiViews ` 
+>
+> `AllowOverride All`
+>
+> `Order allow,deny`
+>
+> `Allow from all `
+>
+> `</Directory>`
 
 On Apache 2.4 Version
-`<Directory /var/www/html>`
-`Options Indexes Includes FollowSymLinks MultiViews`
-`AllowOverride All`
-`Require all granted`
-`</Directory>`
+> `<Directory /var/www/html>`
+>
+> `Options Indexes Includes FollowSymLinks MultiViews`
+>
+> `AllowOverride All`
+>
+> `Require all granted`
+>
+> `</Directory>`
 
 **Please ensure you are using the correct syntax.**
 
