@@ -5,8 +5,7 @@ This is syntax for an Apache webserver.
 ## 1. Ownership
 
 Ensure your upload directory is owned by whatever process runs your web server (usually www-data or apache) - and ensure permissions are set to 755 AND NOT 777! 
-
-e.g. 
+ 
 `chown apache:apache -R uploads/`  
 `chmod 755 -R uploads/`  
 
