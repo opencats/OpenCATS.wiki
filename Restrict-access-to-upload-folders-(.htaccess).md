@@ -49,6 +49,7 @@ On Apache 2.2 Version
 `</Directory>` 
 
 On Apache 2.4 Version this would be
+
 `<Directory /var/www/html>`  
 
 `Options Indexes Includes FollowSymLinks MultiViews`  
