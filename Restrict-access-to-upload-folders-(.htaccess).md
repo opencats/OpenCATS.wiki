@@ -36,7 +36,7 @@ Generally, htaccess is owned by the web process (www-data or apache) however in 
 `Deny from all`  
 `</FilesMatch>`  
 
-###Notes 
+### Notes 
 Note the syntax for htaccess changed from Apache 2.2 to Apache 2.4 - so use the correct syntax for your version of apache. Examples of the change in syntax; 
 
 On Apache 2.2 Version
