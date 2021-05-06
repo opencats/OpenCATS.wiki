@@ -26,11 +26,11 @@ Generally, htaccess is owned by the web process (www-data or apache) however in 
 
 `Options -ExecCGI -Indexes`  
 ` `  
-`# Only the following file extensions are allowed (pdf, rtf, odf, doc, docx, txt, wpd)`  
+`# Only the following file extensions are allowed (pdf, rtf, odt, doc, docx, txt, wpd)`  
 `Order Allow,Deny`  
 `Deny from all`  
 ` `  
-`<FilesMatch "\.([Pp][Dd][Ff]|[Dd][Oo][Cc][Xx]?|[Rr][Tt][Ff]|[Oo][Dd][Ff]|[Tt][Xx][Tt]|[Ww][Pp][Dd])$">`  
+`<FilesMatch "\.([Pp][Dd][Ff]|[Dd][Oo][Cc][Xx]?|[Rr][Tt][Ff]|[Oo][Dd][Tt]|[Tt][Xx][Tt]|[Ww][Pp][Dd])$">`  
 
 `Allow from all`  
 `</FilesMatch>`  
