@@ -17,6 +17,7 @@ I would set htaccess to be r/w by owner (root) and read by group/world
 
 ## 2 .htaccess 
 
+SO if possible I wouldn't use .htaccess, and use the main config file instead (Allow Overrides none) but if you do, then follow this guidance.
 Generally, htaccess is owned by the web process (www-data or apache) however in this instance as opencats will not rewrite it, it's more secure if .htaccess is owned and writable by root only. 
 
 ### for Apache 2.2
@@ -36,16 +37,9 @@ Generally, htaccess is owned by the web process (www-data or apache) however in 
 
 `Allow from all`  
 `</FilesMatch>`  
-` `  
-
-`# Block double extensions from being uploaded or accessed`  
-`<FilesMatch ".*\.([^.]+)\.([a-zA-Z0-9]+)$">`  
-`Order Deny,Allow`  
-`Deny from all`  
-`</FilesMatch>`  
 
 ### On Apache 2.4 the syntax changes - therefore
-*untested as yet - anyone able to confirm?
+
 
 `IndexIgnore *`  
 `# Disable script execution`  
@@ -55,16 +49,43 @@ Generally, htaccess is owned by the web process (www-data or apache) however in 
 
 
 `#grant access if word-processing format`  
-`<FilesMatch "\.([Pp][Dd][Ff]|[Dd][Oo][Cc][Xx]?|[Rr][Tt][Ff]|[Oo][Dd][Tt]|[Tt][Xx][Tt]|[Ww][Pp][Dd])$">`  
+`<FilesMatch "(?i)\.(pdf|docx?|rtf|odt?g?|txt|wpd|jpe?g|png|csv|xlsx?|ppt|msg|heic|tiff?|html?|bmp|wps|xps)$">` 
         `Require all granted`  
 `</FilesMatch>`  
 
-`#deny access for double file extensions`  
-`<FilesMatch ".*\.([^.]+)\.([a-zA-Z0-9]+)$">`  
-        `Require all denied`  
-`</FilesMatch>`
-
-
-
 
 **Finally of course - test, test, test.. once you add your htaccess file, please try to upload valid and invalid files.**
+
+## 3. /etc/apache/apache.conf instead
+
+So the most secure option is to configure your restrictions in apache.conf and to ignore .htaccess files (so if for some reason someone managed to upload a .htaccess file then it'll be ignored)
+
+For Opencats, sample restrictions to add to apache.conf config would be as below;
+ 
+
+`<Directory /var/www/>`  
+        `Options -Indexes +FollowSymLinks`  
+        `AllowOverride None`  
+        `Require all granted`  
+`</Directory>`  
+
+`<Directory /var/www/html/OpenCATS-0.9.6/upload>`  
+`IndexIgnore *`  
+`# Disable script execution`  
+`AddHandler cgi-script .php .php2 .php3 .php4 .php5 .php6 .php7 .php8 .php9 .pl .py .js .jsp .asp .htm .html .$`  
+`Options -ExecCGI -Indexes`  
+`# Only permit particular filetypes`  
+        `<FilesMatch "(?i)\.(pdf|docx?|rtf|odt?g?|txt|wpd|jpe?g|png|csv|xlsx?|ppt|msg|heic|tiff?|html?|bmp|wps|xps)$">`  
+                `Require all granted`  
+        `</FilesMatch>`  
+`</Directory>`  
+
+`<Directory /var/www/html/OpenCATS-0.9.6/attachments>`  
+`IndexIgnore *`  
+`# Disable script execution`  
+`AddHandler cgi-script .php .php2 .php3 .php4 .php5 .php6 .php7 .php8 .php9 .pl .py .js .jsp .asp .htm .html .$`  
+`Options -ExecCGI -Indexes`  
+        `<FilesMatch "(?i)\.(pdf|docx?|rtf|odt?g?|txt|wpd|jpe?g|png|csv|xlsx?|ppt|msg|heic|tiff?|html?|bmp|wps|xps)$">`  
+                `Require all granted`  
+        `</FilesMatch>`  
+`</Directory>`  
