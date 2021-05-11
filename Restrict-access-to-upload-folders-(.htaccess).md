@@ -20,6 +20,11 @@ I would set htaccess to be r/w by owner (root) and read by group/world
 SO if possible I wouldn't use .htaccess, and use the main config file instead (Allow Overrides none) but if you do, then follow this guidance.
 Generally, htaccess is owned by the web process (www-data or apache) however in this instance as opencats will not rewrite it, it's more secure if .htaccess is owned and writable by root only. 
 
+
+This would need a htaccess of this type installed in 
+* opencats/upload, and
+* opencats/attachments 
+
 ### for Apache 2.2
 
  `# Don't list directory contents`  
