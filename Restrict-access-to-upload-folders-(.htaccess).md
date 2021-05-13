@@ -94,3 +94,18 @@ For Opencats, sample restrictions to add to apache.conf config would be as below
                 `Require all granted`  
         `</FilesMatch>`  
 `</Directory>`  
+
+
+## Reference material
+https://blog.devolutions.net/2019/12/how-to-prevent-file-upload-vulnerabilities
+
+https://stackoverflow.com/questions/5689423/how-to-ban-all-executable-files-on-apache
+
+https://stackoverflow.com/questions/6368777/how-to-prevent-uploaded-file-from-being-executed
+
+https://www.sitepoint.com/community/t/securing-image-upload-directory-via-htaccess/44659
+
+https://tomolivercv.wordpress.com/2011/07/24/protect-your-uploads-folder-with-htaccess/
+
+https://github.com/Leuchtfeuer/typo3-secure-downloads/blob/master/Resources/Private/Examples/_.htaccess
+
