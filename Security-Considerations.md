@@ -9,6 +9,7 @@
 9. dependencies/packages
 
 
+
 1. web-exploitable things. e.g. weaknesses in the career portal.
 I don't use the career portal - never have - it's incredibly useful but also the most obvious weakness - it's a web front-end to a critical system (good that you're taking nightly offsite backups!). I export an XML feed to a wordpress jobs plugin instead.
 This doesn't make opencats particularly more vulnerable than any other product but there are precautions you need to take.
