@@ -13,8 +13,7 @@
 1 web-exploitable things. e.g. weaknesses in the career portal.
 I don't use the career portal - never have - it's incredibly useful but also the most obvious weakness - it's a web front-end to a critical system (good that you're taking nightly offsite backups!). I export an XML feed to a wordpress jobs plugin instead.
 This doesn't make opencats particularly more vulnerable than any other product but there are precautions you need to take.
-* Cross-site scripting vulnerabilities and dodgy attachments. Cross-site scripting is mitigated for the front-end. Can you upload a php or python script as an executable? There is configuration described here for an effective htaccess file to prevent dangerous file attachments (scripts) from being uploaded (instead of cv's, or passport photos).
-https://github.com/opencats/OpenCATS/wi ... .htaccess)
+* Cross-site scripting vulnerabilities and dodgy attachments. Cross-site scripting is mitigated for the front-end. Can you upload a php or python script as an executable? There is configuration described [here](https://github.com/opencats/OpenCATS/wiki/Restrict-access-to-upload-folders-(.htaccess)) for an effective htaccess file to prevent dangerous file attachments (scripts) from being uploaded (instead of cv's, or passport photos).
 
 **if you didn't set your directory permissions properly and htaccess restrictions when you installed the app, you might find that I can upload anything to your opencats install, and then am able to execute it on your webserver :shock:
 ..so make sure your directories have the right owners and permissions and that htaccess is blocking someone browsing your directory structure from the web.
