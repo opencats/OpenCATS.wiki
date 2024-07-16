@@ -14,7 +14,7 @@ contributed by @zoomiest from the OpenCATS forums.
 
 **Extract Contents of Tar Ball **
 
-`root@c1:~#tar xvd sphinx-2.1.3-release.tar.gz`
+`root@c1:~# tar -xvzf sphinx-2.1.3-release.tar.gz
 
 **Configure Sphinx Installer**
 
